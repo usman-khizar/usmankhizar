@@ -119,7 +119,7 @@ export default function CitationMonitoringPage() {
               Ready to start tracking AI citations?
             </h2>
             <p style={{ fontFamily: 'var(--font-lora)', fontSize: '1.05rem', color: '#5C5248', lineHeight: 1.75, marginBottom: '1.5rem' }}>
-              Citation monitoring is the measurement layer of the full <Link href="/services/geo-consulting" style={{ color: '#C4533A', textDecoration: 'none' }}>GEO consulting</Link> strategy — it turns effort into data.
+              Citation monitoring is the measurement layer of the full <Link href="/services/geo-consulting" style={{ color: '#C4533A', textDecoration: 'none' }}>GEO consulting</Link> strategy — it turns effort into data. To compare the tracking platforms, see my guide to the <Link href="/blog/best-generative-engine-optimization-tools" style={{ color: '#C4533A', textDecoration: 'none' }}>best GEO tools</Link>.
             </p>
             <Link href="/contact" className="btn-primary">Set Up Citation Monitoring →</Link>
           </div>

@@ -1,5 +1,12 @@
 import { Post } from '@/components/blog/PostCard'
 import { offPageSeoCheckers } from './post-content/off-page-seo-checkers'
+import { geoTools } from './post-content/geo-tools'
+import { rankInChatgpt } from './post-content/rank-in-chatgpt'
+import { whiteLabelSeo } from './post-content/white-label-seo'
+import { marketingEngineer } from './post-content/marketing-engineer'
+import { contentEngineer } from './post-content/content-engineer'
+import { marketingEngineerVs } from './post-content/marketing-engineer-vs'
+import { becomeMarketingEngineer } from './post-content/become-marketing-engineer'
 
 export interface FullPost extends Post {
   content: string
@@ -7,6 +14,76 @@ export interface FullPost extends Post {
 }
 
 export const allPosts: FullPost[] = [
+  {
+    slug: 'marketing-engineer',
+    title: 'What Is a Marketing Engineer? Role, Skills, and Tools',
+    teaser: 'A marketing engineer builds AI systems and automations that run marketing work. What the role does, the skills it needs, and how it compares with related jobs.',
+    category: 'Marketing',
+    readTime: '9 min read',
+    date: '2026-12-08',
+    author: 'Usman Khizar',
+    content: marketingEngineer,
+  },
+  {
+    slug: 'content-engineer',
+    title: 'What Is a Content Engineer in Marketing?',
+    teaser: 'What a content engineer does, the skills the role needs, and how it differs from content writers, strategists, and marketing engineers.',
+    category: 'Marketing',
+    readTime: '7 min read',
+    date: '2026-12-08',
+    author: 'Usman Khizar',
+    content: contentEngineer,
+  },
+  {
+    slug: 'marketing-engineer-vs-gtm-engineer',
+    title: 'Marketing Engineer vs. GTM Engineer, Growth Engineer, and Marketing Ops',
+    teaser: 'How six similar-sounding roles differ, what each one owns, and which one your business actually needs.',
+    category: 'Marketing',
+    readTime: '8 min read',
+    date: '2026-12-08',
+    author: 'Usman Khizar',
+    content: marketingEngineerVs,
+  },
+  {
+    slug: 'how-to-become-a-marketing-engineer',
+    title: 'How to Become a Marketing Engineer: A Practical Path',
+    teaser: 'The skills to learn, in order, and the portfolio projects that prove you can build marketing systems.',
+    category: 'Marketing',
+    readTime: '7 min read',
+    date: '2026-12-08',
+    author: 'Usman Khizar',
+    content: becomeMarketingEngineer,
+  },
+  {
+    slug: 'best-generative-engine-optimization-tools',
+    title: 'Best Generative Engine Optimization (GEO) Tools for 2026',
+    teaser: 'The 10 best GEO tools for tracking your brand in ChatGPT, Google AI Overviews, AI Mode, and Perplexity, with free options and checked prices.',
+    category: 'SEO/GEO/AEO',
+    readTime: '12 min read',
+    date: '2026-12-08',
+    author: 'Usman Khizar',
+    content: geoTools,
+  },
+  {
+    slug: 'how-to-rank-in-chatgpt',
+    title: 'How to Rank in ChatGPT: A Practical Guide for 2026',
+    teaser: 'How ChatGPT search chooses sources, the 8 steps that get your brand cited, and how to check whether it is working.',
+    category: 'SEO/GEO/AEO',
+    readTime: '10 min read',
+    date: '2026-12-08',
+    author: 'Usman Khizar',
+    content: rankInChatgpt,
+  },
+  {
+    slug: 'white-label-seo',
+    title: 'White Label SEO: What It Is and How It Works',
+    teaser: 'How agencies sell SEO under their own brand, what white label SEO includes, how to price it, and 10 questions to ask a partner.',
+    category: 'SEO',
+    readTime: '9 min read',
+    date: '2026-12-08',
+    author: 'Usman Khizar',
+    content: whiteLabelSeo,
+  },
   {
     slug: 'best-off-page-seo-checker',
     title: '10 Best Off-Page SEO Checkers (Free and Paid) for 2026',
@@ -59,7 +136,9 @@ Practical answer: you don't choose. Build SEO foundation, layer GEO signals. Con
 
 Brands winning in 2026 build for both surfaces simultaneously.
 
-Need help with GEO? Book a GEO consulting session.`,
+Next, read [how to rank in ChatGPT](/blog/how-to-rank-in-chatgpt) and see the [best GEO tools](/blog/best-generative-engine-optimization-tools) for tracking AI visibility.
+
+Need help with GEO? Book a [GEO consulting](/services/geo-consulting) session.`,
   },
   {
     slug: 'parasite-seo-7-platforms',
@@ -259,7 +338,9 @@ Avoid: hedge phrases making content uncitable. "It depends", "many factors", "re
 
 AEO not separate strategy. What happens when you write content the way answer engines need to read it.
 
-Need AEO help? Book AEO consulting.`,
+For ChatGPT specifically, read [how to rank in ChatGPT](/blog/how-to-rank-in-chatgpt).
+
+Need AEO help? Book [AEO consulting](/services/aeo-consulting).`,
   },
 ]
 

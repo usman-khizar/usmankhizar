@@ -250,6 +250,148 @@ export const searchAtlasExtraFaqs: Faq[] = [
 
 // FAQs for blog posts written as plain text (the long-form posts have their own).
 export const postFaqs: Record<string, Faq[]> = {
+  'marketing-engineer': [
+    {
+      q: 'What is a marketing engineer?',
+      a: 'A marketing engineer is a marketer who builds systems instead of doing every task by hand. They use AI agents, automations, APIs, and data pipelines to run repeat marketing work, and keep people in charge of decisions that need judgment.',
+    },
+    {
+      q: 'What does a marketing engineer do?',
+      a: 'A marketing engineer builds research agents, content pipelines, lead routing, CRM follow-up, and automated reporting, so the same marketing team can do more without doing more manual work.',
+    },
+    {
+      q: 'Who created the marketing engineer title?',
+      a: 'Profound, an AI search company, popularised the title in 2026, describing a marketing engineer as a full-stack marketer with the skills of a builder. An older academic meaning of marketing engineering refers to data-driven decision models.',
+    },
+    {
+      q: 'What skills does a marketing engineer need?',
+      a: 'Marketing skills such as positioning, SEO, funnels, and analytics, plus builder skills such as workflow automation, working with AI models, APIs and webhooks, CRM setup, and basic code.',
+    },
+    {
+      q: 'What is the difference between a marketing engineer and marketing operations?',
+      a: 'Marketing operations keeps the marketing tools, data, and processes running. A marketing engineer builds new systems on top of them. In small teams one person often does both.',
+    },
+  ],
+  'content-engineer': [
+    {
+      q: 'What is a content engineer?',
+      a: 'In marketing, a content engineer builds the systems behind content production: research, briefs, AI drafting, quality checks, publishing, and refreshing old pages, with editors approving the work.',
+    },
+    {
+      q: 'What does a content engineer actually do?',
+      a: 'A content engineer owns the content pipeline from idea to published page. They automate research and briefs, maintain prompts and brand rules, build quality checks, connect the workflow to the CMS, and flag pages that need updating.',
+    },
+    {
+      q: 'What roles are similar to a content engineer?',
+      a: 'Marketing engineer, marketing operations manager, technical SEO specialist, content operations manager, and marketing technologist all overlap with the content engineer role.',
+    },
+    {
+      q: 'Is a content engineer the same as a content writer?',
+      a: 'No. A content writer writes individual pieces. A content engineer builds the system that produces, checks, and updates content at scale, while writers and editors focus on quality.',
+    },
+  ],
+  'marketing-engineer-vs-gtm-engineer': [
+    {
+      q: 'What is the difference between a marketing engineer and a GTM engineer?',
+      a: 'Both build systems with AI and automation. A GTM engineer focuses on the sales pipeline, especially outbound lists and outreach, often in Clay. A marketing engineer focuses on inbound marketing: content, search, brand, and the website.',
+    },
+    {
+      q: 'What is a growth engineer?',
+      a: 'A growth engineer is a software engineer who works on growth goals inside a product, such as sign-up flows, onboarding, referral loops, and experiments.',
+    },
+    {
+      q: 'What is a technical marketing engineer?',
+      a: 'A technical marketing engineer is an engineer at a hardware, networking, or infrastructure software company who builds product demos, writes technical content, and trains sales teams. It is a different job from a marketing engineer.',
+    },
+    {
+      q: 'Which marketing role should a small business hire?',
+      a: 'Usually none of them full time. Most small businesses need a few reliable systems, such as lead capture, CRM follow-up, content, and reporting, built once and maintained by a fractional marketer.',
+    },
+  ],
+  'how-to-become-a-marketing-engineer': [
+    {
+      q: 'How do I become a marketing engineer?',
+      a: 'Learn marketing fundamentals, then workflow automation, working with AI models, APIs and webhooks, a CRM, and basic code. Build three to five real marketing systems and document them in a portfolio.',
+    },
+    {
+      q: 'Do I need a degree to become a marketing engineer?',
+      a: 'No. The role is too new for a standard degree path. Employers and clients care most about working systems you have built.',
+    },
+    {
+      q: 'Which tools should a marketing engineer learn first?',
+      a: 'Start with one automation tool such as n8n, Make, or Zapier, one CRM such as GoHighLevel or HubSpot, and an AI model you can call from your workflows.',
+    },
+    {
+      q: 'How long does it take to become a marketing engineer?',
+      a: 'A marketer who knows the fundamentals can build useful automations within weeks and a solid portfolio within a few months. Someone new to marketing should expect longer.',
+    },
+  ],
+  'best-generative-engine-optimization-tools': [
+    {
+      q: 'What are generative engine optimization (GEO) tools?',
+      a: 'GEO tools track whether your brand appears in AI answers from ChatGPT, Google AI Overviews, AI Mode, Perplexity, and Gemini. They run a set of prompts on a schedule and report your mentions, the pages cited as sources, and how you compare with competitors.',
+    },
+    {
+      q: 'Is there a free GEO tool?',
+      a: 'Yes. Google Search Console shows AI Overviews and AI Mode data for your own site, and Bing Webmaster Tools has an AI Performance report for Microsoft Copilot citations. Both are free. Paid tools add ChatGPT and Perplexity tracking and competitor comparisons.',
+    },
+    {
+      q: 'What is the best GEO tool for a small business?',
+      a: 'Start with Google Search Console and Bing Webmaster Tools, then add Otterly.AI, which starts at 29 euros a month. Teams that want daily data usually choose Peec AI, from 95 dollars a month.',
+    },
+    {
+      q: 'Do I need a GEO tool if I already use Semrush or Ahrefs?',
+      a: 'Usually not a separate one. Semrush includes AI search tracking in its SEO plan, and Ahrefs includes Brand Radar custom prompts in its paid plans. Use those first and only add a specialist tool if you need more engines or daily runs.',
+    },
+    {
+      q: 'Can a GEO tool get my brand cited by ChatGPT?',
+      a: 'No. A GEO tool measures visibility, it does not create it. Citations come from crawlable pages that answer questions directly, contain specific facts, and come from a brand other trusted sites already mention.',
+    },
+  ],
+  'how-to-rank-in-chatgpt': [
+    {
+      q: 'How do I get my website to show up in ChatGPT?',
+      a: 'Allow OpenAI\'s OAI-SearchBot in robots.txt, make sure your pages appear in normal search, answer questions in the first two sentences of each page, add specific facts, and earn mentions on the sites ChatGPT already cites in your category.',
+    },
+    {
+      q: 'Can I pay to rank in ChatGPT?',
+      a: 'No. OpenAI does not offer paid placement in ChatGPT search answers. It says it ranks results using multiple factors and that placement is not guaranteed.',
+    },
+    {
+      q: 'Does blocking GPTBot remove my site from ChatGPT search?',
+      a: 'No. GPTBot collects content for training, and OAI-SearchBot finds pages for ChatGPT search. They are independent, so you can block GPTBot and still allow OAI-SearchBot to stay eligible for search answers.',
+    },
+    {
+      q: 'How do I know if ChatGPT mentions my brand?',
+      a: 'Ask ChatGPT the questions your buyers ask, with search turned on, and record whether you are named or cited. Check Google Analytics for referral traffic from chatgpt.com, or use a tool such as Peec AI, Otterly.AI, Semrush, or Ahrefs Brand Radar to track prompts automatically.',
+    },
+    {
+      q: 'Is ranking in ChatGPT different from SEO?',
+      a: 'Mostly not. The same work that helps you rank on Google, like crawlable pages, clear answers, original facts, and a well-known brand, is what gets you cited by ChatGPT. The main extra step is checking that OpenAI\'s search crawler can reach your site.',
+    },
+  ],
+  'white-label-seo': [
+    {
+      q: 'What is white label SEO?',
+      a: 'White label SEO is when an agency sells SEO services under its own brand while a specialist partner does the work behind the scenes. The client only deals with the agency and sees the agency\'s branding on every report.',
+    },
+    {
+      q: 'How does white label SEO work?',
+      a: 'The agency sells SEO to the client and sets the price. The white label partner audits the site, delivers the work, and supplies unbranded reports. The agency adds its logo, sends the reports, and keeps the difference between the partner\'s fee and the client\'s fee.',
+    },
+    {
+      q: 'Is white label SEO legal?',
+      a: 'Yes. White label SEO is a normal subcontracting arrangement. Your contract with the client covers the results you promise, so make sure your agreement with the partner covers quality, confidentiality, and what happens if a client cancels.',
+    },
+    {
+      q: 'How much should I charge for white label SEO?',
+      a: 'Charge enough to cover the partner\'s wholesale fee, your own account management time, and your profit. Prices vary widely by provider and scope, so start from your partner\'s real cost and price fixed monthly packages rather than hours.',
+    },
+    {
+      q: 'How do I choose a white label SEO company?',
+      a: 'Ask who does the work, see sample audits and reports, ask where links come from, confirm reports are unbranded, agree response times, and sign a non-solicitation agreement. Then trial one client for three months before moving more accounts.',
+    },
+  ],
   'best-off-page-seo-checker': [
     {
       q: 'What is the best off-page SEO checker?',
