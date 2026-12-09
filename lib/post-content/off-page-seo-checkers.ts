@@ -46,6 +46,9 @@ I looked at four things: how big and fresh each tool's link index is, how clearl
 
 ## 1. Google Search Console
 
+![Google Search Console page, used to check backlinks and off-page SEO](/blog-images/best-off-page-seo-checker/google-search-console.jpg)
+Google Search Console. Source: search.google.com, captured 9 December 2026.
+
 **Best for:** checking your own backlinks for free, straight from Google.
 
 Search Console's **Links** report shows your top linking sites, your most-linked pages, and the anchor text other sites use. It is the only tool on this list with data from Google itself.
@@ -54,6 +57,9 @@ Search Console's **Links** report shows your top linking sites, your most-linked
 - **Watch out for:** it only shows your own site, shows a sample rather than every link, and has no authority scores or competitor data.
 
 ## 2. Ahrefs
+
+![Ahrefs Backlink Checker page, used to check backlinks and off-page SEO](/blog-images/best-off-page-seo-checker/ahrefs.jpg)
+Ahrefs Backlink Checker. Source: ahrefs.com, captured 9 December 2026.
 
 **Best for:** the most complete picture of any site's backlinks.
 
@@ -64,6 +70,9 @@ Ahrefs Site Explorer shows backlinks, referring domains, Domain Rating (DR), anc
 
 ## 3. Semrush
 
+![Semrush Backlink Checker page, used to check backlinks and off-page SEO](/blog-images/best-off-page-seo-checker/semrush.jpg)
+Semrush Backlink Checker. Source: semrush.com, captured 9 December 2026.
+
 **Best for:** backlink audits and finding links your competitors have but you don't.
 
 Semrush Backlink Analytics shows a site's links and Authority Score. Backlink Audit flags risky links, and Backlink Gap lists sites that link to your competitors but not to you, which is a ready-made outreach list.
@@ -72,6 +81,9 @@ Semrush Backlink Analytics shows a site's links and Authority Score. Backlink Au
 - **Watch out for:** the useful reports sit behind the paid plans.
 
 ## 4. Moz Link Explorer
+
+![Moz Link Explorer page, used to check backlinks and off-page SEO](/blog-images/best-off-page-seo-checker/moz-link-explorer.jpg)
+Moz Link Explorer. Source: moz.com, captured 9 December 2026.
 
 **Best for:** Domain Authority and spotting spammy links.
 
@@ -82,6 +94,9 @@ Moz created Domain Authority (DA), still the most quoted authority score. Link E
 
 ## 5. Majestic
 
+![Majestic page, used to check backlinks and off-page SEO](/blog-images/best-off-page-seo-checker/majestic.jpg)
+Majestic. Source: majestic.com, captured 9 December 2026.
+
 **Best for:** judging link quality rather than quantity.
 
 Majestic splits authority into **Citation Flow** (how many links) and **Trust Flow** (how close those links are to trusted sites). A big gap between the two is a quick warning sign of low-quality links. Topical Trust Flow shows which subjects your links come from.
@@ -90,6 +105,9 @@ Majestic splits authority into **Citation Flow** (how many links) and **Trust Fl
 - **Watch out for:** the interface feels dated, and it focuses only on links.
 
 ## 6. Bing Webmaster Tools
+
+![Bing Webmaster Tools page, used to check backlinks and off-page SEO](/blog-images/best-off-page-seo-checker/bing-webmaster-tools.jpg)
+Bing Webmaster Tools. Source: bing.com/webmasters, captured 9 December 2026.
 
 **Best for:** free competitor link comparison.
 
@@ -100,6 +118,9 @@ Bing's **Backlinks** report shows your own links, and its **Similar sites** view
 
 ## 7. SE Ranking
 
+![SE Ranking Backlink Checker page, used to check backlinks and off-page SEO](/blog-images/best-off-page-seo-checker/se-ranking.jpg)
+SE Ranking Backlink Checker. Source: seranking.com, captured 9 December 2026.
+
 **Best for:** tracking specific links you built or paid for.
 
 SE Ranking includes a backlink checker for any site, plus a **Backlink Monitor** that checks whether particular links are still live and still followed. That is useful after outreach or guest posting, when links quietly disappear.
@@ -108,6 +129,9 @@ SE Ranking includes a backlink checker for any site, plus a **Backlink Monitor**
 - **Watch out for:** its index is smaller than the biggest tools.
 
 ## 8. Search Atlas
+
+![Search Atlas page, used to check backlinks and off-page SEO](/blog-images/best-off-page-seo-checker/search-atlas.jpg)
+Search Atlas. Source: searchatlas.com, captured 9 December 2026.
 
 **Best for:** teams that want backlink data and on-site fixes in one platform.
 
@@ -145,6 +169,9 @@ Off-page work wastes effort if the page itself is weak. These free tools check t
 - **[Schema Markup Generator](/tools/schema-generator):** creates FAQ, Article, and Person schema, ready to paste.
 
 ## How to run an off-page SEO check in 6 steps
+
+![Infographic: six steps to run an off-page SEO check, from Search Console links to unlinked mentions](/blog-images/best-off-page-seo-checker/off-page-check-steps.jpg)
+The six-step off-page SEO check.
 
 1. Open Google Search Console's Links report and note your top linking sites and pages.
 2. Run your domain through Ahrefs, Semrush, or Moz to see referring domains and your authority score.

@@ -71,6 +71,10 @@ export default function Footer() {
                 { label: 'Local SEO', href: '/services/local-seo-specialist' },
                 { label: 'SaaS SEO', href: '/services/saas-seo' },
                 { label: 'E-commerce SEO', href: '/services/ecommerce-seo' },
+                { label: 'GoHighLevel Expert', href: '/services/gohighlevel-expert' },
+                { label: 'AI Automation', href: '/services/ai-automation' },
+                { label: 'Website Design', href: '/services/website-design' },
+                { label: 'Reputation Management', href: '/services/reputation-management' },
               ].map((item) => (
                 <Link
                   key={item.href}

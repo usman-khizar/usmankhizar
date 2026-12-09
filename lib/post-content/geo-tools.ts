@@ -25,6 +25,9 @@ Prices and engines were checked on each vendor's own site on 8 December 2026. Th
 
 ## What generative engine optimization tools do
 
+![Infographic: the six things a GEO tool measures, from mentions and citations to AI crawler activity](/blog-images/best-generative-engine-optimization-tools/what-geo-tools-measure.jpg)
+The six things most GEO tools measure.
+
 A GEO tool works like a rank tracker for AI search. Instead of tracking where a page ranks for a keyword, it tracks what AI answers say when someone asks a question about your market. Most purpose-built GEO platforms measure five things:
 
 - **Mentions:** how often your brand appears in AI answers for the prompts you track.
@@ -49,6 +52,9 @@ That is why SEO and GEO tools sit side by side rather than replacing each other.
 
 ## 1. Google Search Console
 
+![Google Search Console homepage, showing its AI search visibility product](/blog-images/best-generative-engine-optimization-tools/google-search-console.jpg)
+Google Search Console homepage. Source: search.google.com, captured 9 December 2026.
+
 **Best for:** free AI search data for your own site, straight from Google.
 
 Search Console now shows how people find your content through AI experiences like AI Overviews and AI Mode, including a Generative AI performance report. ([Google Search Central](https://developers.google.com/search/docs/appearance/ai-features)) It cannot show what Google says about your competitors, and it does not track ChatGPT or Perplexity.
@@ -58,6 +64,9 @@ Search Console now shows how people find your content through AI experiences lik
 
 ## 2. Bing Webmaster Tools (AI Performance)
 
+![Bing Webmaster Tools homepage, showing its AI search visibility product](/blog-images/best-generative-engine-optimization-tools/bing-webmaster-tools.jpg)
+Bing Webmaster Tools homepage. Source: bing.com/webmasters, captured 9 December 2026.
+
 **Best for:** seeing when Microsoft Copilot cites your pages, for free.
 
 Microsoft launched the AI Performance report in February 2026 as a public preview. It covers Microsoft Copilot, AI-generated summaries in Bing, and select partner integrations, and shows total citations, cited pages, a sample of the queries that grounded those answers, and trends over time. ([Bing Webmaster Blog](https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/))
@@ -66,6 +75,9 @@ Microsoft launched the AI Performance report in February 2026 as a public previe
 - **Watch out for:** Microsoft surfaces only, and it is still labelled a preview.
 
 ## 3. Otterly.AI
+
+![Otterly.AI homepage, showing its AI search visibility product](/blog-images/best-generative-engine-optimization-tools/otterly-ai.jpg)
+Otterly.AI homepage. Source: otterly.ai, captured 9 December 2026.
 
 **Best for:** small businesses and solo marketers who want prompt tracking on a tight budget.
 
@@ -77,6 +89,9 @@ Otterly tracks brand mentions and citations across a long list of AI engines, in
 
 ## 4. Peec AI
 
+![Peec AI homepage, showing its AI search visibility product](/blog-images/best-generative-engine-optimization-tools/peec-ai.jpg)
+Peec AI homepage. Source: peec.ai, captured 9 December 2026.
+
 **Best for:** daily AI visibility tracking for growing brands and agencies.
 
 Peec AI tracks ChatGPT, Perplexity, AI Overviews, AI Mode, Gemini, Meta AI, Bing AI Mode, Naver AI Briefing, and Baidu's ERNIE, with competitor benchmarking and source analysis. It is one of the most common picks for teams that want clean daily data without an enterprise contract.
@@ -87,6 +102,9 @@ Peec AI tracks ChatGPT, Perplexity, AI Overviews, AI Mode, Gemini, Meta AI, Bing
 
 ## 5. SE Visible (by SE Ranking)
 
+![SE Visible homepage, showing its AI search visibility product](/blog-images/best-generative-engine-optimization-tools/se-visible.jpg)
+SE Visible homepage. Source: visible.seranking.com, captured 9 December 2026.
+
 **Best for:** agencies that already report SEO in SE Ranking.
 
 SE Visible tracks ChatGPT, Gemini, Google AI Mode, AI Overviews, and Copilot on all plans, with Claude on the Agency plan. It covers competitor comparisons, the sources AI engines cite, and prompt-level analysis.
@@ -95,6 +113,9 @@ SE Visible tracks ChatGPT, Gemini, Google AI Mode, AI Overviews, and Copilot on 
 - **Watch out for:** Claude tracking needs the top plan.
 
 ## 6. Semrush AI Visibility Toolkit
+
+![Semrush AI Visibility Toolkit homepage, showing its AI search visibility product](/blog-images/best-generative-engine-optimization-tools/semrush-ai.jpg)
+Semrush AI Visibility Toolkit homepage. Source: semrush.com, captured 9 December 2026.
 
 **Best for:** teams that already run their SEO in Semrush.
 
@@ -106,6 +127,9 @@ Semrush tracks brand performance and custom prompts across AI search, including 
 
 ## 7. Ahrefs Brand Radar
 
+![Ahrefs Brand Radar homepage, showing its AI search visibility product](/blog-images/best-generative-engine-optimization-tools/ahrefs-brand-radar.jpg)
+Ahrefs Brand Radar homepage. Source: ahrefs.com, captured 9 December 2026.
+
 **Best for:** teams already on Ahrefs who want AI share of voice next to backlinks.
 
 Brand Radar tracks mentions, citations, and share of voice across Google AI Overviews, AI Mode, ChatGPT, Gemini, Perplexity, and Claude. It combines your own custom prompts with Ahrefs' large AI Visibility Index, so you can see how a brand performs across thousands of prompts you didn't write.
@@ -114,6 +138,9 @@ Brand Radar tracks mentions, citations, and share of voice across Google AI Over
 - **Watch out for:** the full AI Visibility Index is a paid add-on.
 
 ## 8. Scrunch
+
+![Scrunch homepage, showing its AI search visibility product](/blog-images/best-generative-engine-optimization-tools/scrunch.jpg)
+Scrunch homepage. Source: scrunch.com, captured 9 December 2026.
 
 **Best for:** brands that want to control what AI agents read about them.
 
@@ -125,6 +152,9 @@ Scrunch monitors citations across ChatGPT, Perplexity, Gemini, AI Overviews, AI 
 
 ## 9. Goodie
 
+![Goodie homepage, showing its AI search visibility product](/blog-images/best-generative-engine-optimization-tools/goodie.jpg)
+Goodie homepage. Source: higoodie.com, captured 9 December 2026.
+
 **Best for:** teams that want monitoring, content actions, and revenue attribution in one platform.
 
 Goodie's Core plan tracks ChatGPT, AI Overviews, Perplexity, AI Mode, and Copilot. Higher plans add Gemini and more engines.
@@ -134,6 +164,9 @@ Goodie's Core plan tracks ChatGPT, AI Overviews, Perplexity, AI Mode, and Copilo
 - **Watch out for:** engine coverage depends heavily on the plan.
 
 ## 10. Profound
+
+![Profound homepage, showing its AI search visibility product](/blog-images/best-generative-engine-optimization-tools/profound.jpg)
+Profound homepage. Source: tryprofound.com, captured 9 December 2026.
 
 **Best for:** enterprise GEO programmes with a dedicated team.
 

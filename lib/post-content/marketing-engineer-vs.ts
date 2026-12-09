@@ -59,6 +59,9 @@ A marketing technologist chooses, connects, and manages the marketing technology
 
 ## Which role does your business need?
 
+![Infographic matching common business problems to the marketing role that solves them](/blog-images/marketing-engineer-vs-gtm-engineer/which-role.jpg)
+Match the role to the problem you have today.
+
 | Your situation | Start with |
 | Team overloaded with repeat marketing tasks | Marketing engineer |
 | Leads lost, CRM messy, reports unreliable | Marketing operations |

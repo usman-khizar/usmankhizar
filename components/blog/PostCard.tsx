@@ -1,6 +1,8 @@
 'use client'
 
+import Image from 'next/image'
 import Link from 'next/link'
+import { coverImage } from '@/lib/blog-images'
 import PillTag from '../ui/PillTag'
 
 export interface Post {
@@ -29,6 +31,9 @@ export default function PostCard({ post }: { post: Post }) {
           el.style.boxShadow = 'none'
         }}
       >
+        <div style={{ position: 'relative', aspectRatio: '1200 / 630', margin: '-28px -28px 20px', overflow: 'hidden', borderBottom: '1px solid #E2D9CB' }}>
+          <Image src={coverImage(post.slug)} alt={post.title} fill sizes="(max-width: 768px) 100vw, 400px" style={{ objectFit: 'cover' }} />
+        </div>
         <div className="flex items-center justify-between mb-4">
           <PillTag>{post.category}</PillTag>
           <span style={{ fontFamily: 'var(--font-dm-sans)', fontSize: '0.75rem', color: '#5C5248' }}>{post.readTime}</span>

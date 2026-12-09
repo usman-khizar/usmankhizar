@@ -41,6 +41,9 @@ The pattern that holds across studies: ChatGPT favours sources that are **specif
 
 ## How to rank in ChatGPT: 8 steps
 
+![Infographic: 8 steps to get cited by ChatGPT, from allowing OAI-SearchBot to keeping pages updated](/blog-images/how-to-rank-in-chatgpt/rank-in-chatgpt-steps.jpg)
+The eight steps at a glance.
+
 ### 1. Let OAI-SearchBot crawl your site
 
 Open yourdomain.com/robots.txt and check that OAI-SearchBot isn't blocked. Also check your firewall or CDN. Some security settings block AI bots by default. A safe starting point looks like this:

@@ -6,6 +6,9 @@ export const becomeMarketingEngineer = `To become a marketing engineer, learn ma
 
 Here is a practical path, in the order I would learn it.
 
+![Infographic: a seven-step learning path to become a marketing engineer](/blog-images/how-to-become-a-marketing-engineer/learning-path.jpg)
+The seven-step learning path.
+
 ## Step 1: Get good at marketing first
 
 A marketing engineer who doesn't understand marketing builds fast systems that produce the wrong thing. Before you automate, learn:

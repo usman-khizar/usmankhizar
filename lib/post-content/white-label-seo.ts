@@ -9,6 +9,9 @@ This guide explains how white label SEO works, what is usually included, how to 
 
 ## How white label SEO works
 
+![Infographic: the five steps of white label SEO, from the agency selling to the agency reporting](/blog-images/white-label-seo/how-white-label-seo-works.jpg)
+How a white label SEO arrangement runs, step by step.
+
 A typical white label SEO arrangement has three parties and five steps:
 
 1. **The agency sells.** Your agency wins the client, agrees the goals, and sets the monthly price.

@@ -9,6 +9,9 @@ Content engineering is one branch of the wider [marketing engineer](/blog/market
 
 ## What does a content engineer actually do?
 
+![Infographic: the six stages of a content pipeline a content engineer builds](/blog-images/content-engineer/content-pipeline.jpg)
+The content pipeline, from research to refreshing old pages.
+
 A content engineer owns the content pipeline from idea to published page:
 
 1. **Research:** pulls keyword, competitor, and customer data automatically, so every piece starts from real demand.

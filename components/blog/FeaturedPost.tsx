@@ -1,6 +1,8 @@
 'use client'
 
+import Image from 'next/image'
 import Link from 'next/link'
+import { coverImage } from '@/lib/blog-images'
 import PillTag from '../ui/PillTag'
 import type { Post } from './PostCard'
 
@@ -29,7 +31,10 @@ export default function FeaturedPost({ post }: { post: Post }) {
           el.style.boxShadow = 'none'
         }}
       >
-        <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: 4, backgroundColor: '#C4533A' }} />
+        <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: 4, backgroundColor: '#C4533A', zIndex: 1 }} />
+        <div style={{ position: 'relative', aspectRatio: '1200 / 630', margin: 'calc(-1 * clamp(24px, 4vw, 48px)) calc(-1 * clamp(24px, 4vw, 48px)) 24px', overflow: 'hidden' }}>
+          <Image src={coverImage(post.slug)} alt={post.title} fill sizes="(max-width: 1024px) 100vw, 900px" style={{ objectFit: 'cover' }} />
+        </div>
         <div className="flex flex-wrap items-center gap-3 mb-5">
           <span style={{ backgroundColor: '#141210', color: '#FAF8F4', borderRadius: '100px', padding: '4px 12px', fontFamily: 'var(--font-dm-sans)', fontWeight: 600, fontSize: '0.72rem', letterSpacing: '0.06em' }}>
             FEATURED

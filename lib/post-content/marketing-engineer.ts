@@ -32,6 +32,9 @@ Three changes made the marketing engineer possible:
 
 ## Marketing engineer skills
 
+![Infographic comparing the marketing skills and builder skills a marketing engineer needs](/blog-images/marketing-engineer/marketing-engineer-skills.jpg)
+A marketing engineer combines marketing judgment with builder skills.
+
 The role sits between marketing and engineering, so the skill set has two halves.
 
 **Marketing skills:**

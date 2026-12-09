@@ -1,0 +1,57 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;600;700&display=block">
+<style>
+  * { margin: 0; box-sizing: border-box; }
+  body { width: 1200px; padding: 56px 60px 44px; background: #FAF8F4; color: #1A1A1A; font-family: 'DM Sans', sans-serif; }
+  .kicker { font-weight: 700; font-size: 20px; letter-spacing: .1em; text-transform: uppercase; color: #A8432D; }
+  h1 { margin: 10px 0 8px; font: 400 50px/1.1 'Archivo Black', sans-serif; letter-spacing: -.4px; max-width: 980px; text-wrap: balance; }
+  .sub { font-size: 25px; color: #5C5248; max-width: 900px; line-height: 1.45; }
+  .grid { display: grid; gap: 18px; margin-top: 34px; }
+  .card { background: #FFFFFF; border: 1.5px solid #E2D9CB; border-radius: 14px; padding: 22px 24px; display: flex; gap: 16px; align-items: flex-start; }
+  .num { flex: none; width: 52px; height: 52px; border-radius: 50%; background: #C4533A; color: #FFF; font: 400 23px/52px 'Archivo Black', sans-serif; text-align: center; }
+  .card h3 { font-size: 28px; font-weight: 700; line-height: 1.25; }
+  .card p { margin-top: 6px; font-size: 22px; line-height: 1.45; color: #4A413A; }
+  .cols { display: grid; gap: 22px; margin-top: 34px; }
+  .col { background: #FFFFFF; border: 1.5px solid #E2D9CB; border-radius: 14px; overflow: hidden; }
+  .col h2 { background: #1b1a19; color: #F5F0E8; font-size: 27px; font-weight: 700; padding: 16px 22px; }
+  .col.accent h2 { background: #C4533A; }
+  .col ul { list-style: none; padding: 8px 22px 14px; }
+  .col li { padding: 12px 0; font-size: 23px; line-height: 1.4; border-bottom: 1px solid #EFE7DA; }
+  .col li:last-child { border-bottom: none; }
+  .col li b { display: block; font-size: 15px; letter-spacing: .05em; text-transform: uppercase; color: #8C7F6E; margin-bottom: 2px; }
+  .foot { margin-top: 30px; display: flex; justify-content: space-between; font-size: 20px; color: #8C7F6E; }
+  .foot b { color: #1A1A1A; } .foot span.dot { color: #C4533A; }
+</style>
+<div class="kicker" id="kicker"></div>
+<h1 id="title"></h1>
+<p class="sub" id="sub"></p>
+<div id="body"></div>
+<div class="foot"><div id="source"></div><div><b>usmankhizar.com</b><span class="dot">.</span></div></div>
+<script>
+  const g = JSON.parse(decodeURIComponent(location.hash.slice(1)))
+  const $ = (id) => document.getElementById(id)
+  $('kicker').textContent = g.kicker || ''
+  $('title').textContent = g.title
+  $('sub').textContent = g.sub || ''
+  $('source').textContent = g.source || ''
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e }
+  if (g.type === 'steps') {
+    const grid = el('div', 'grid'); grid.style.gridTemplateColumns = `repeat(${g.cols || 2}, 1fr)`
+    g.items.forEach(([h, p], i) => {
+      const card = el('div', 'card'); card.append(el('div', 'num', g.bullets ? '✓' : String(i + 1)))
+      const t = el('div'); t.append(el('h3', '', h)); if (p) t.append(el('p', '', p)); card.append(t); grid.append(card)
+    })
+    $('body').append(grid)
+  } else if (g.type === 'compare') {
+    const cols = el('div', 'cols'); cols.style.gridTemplateColumns = `repeat(${g.columns.length}, 1fr)`
+    g.columns.forEach((c, i) => {
+      const col = el('div', 'col' + (i === g.accent ? ' accent' : '')); col.append(el('h2', '', c.title))
+      const ul = el('ul'); c.items.forEach((it) => {
+        const li = el('li'); if (Array.isArray(it)) { li.append(el('b', '', it[0])); li.append(document.createTextNode(it[1])) } else li.textContent = it
+        ul.append(li)
+      }); col.append(ul); cols.append(col)
+    })
+    $('body').append(cols)
+  }
+</script>
