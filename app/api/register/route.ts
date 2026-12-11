@@ -1,7 +1,8 @@
-import { NextRequest, NextResponse } from 'next/server'
+import { after, NextRequest, NextResponse } from 'next/server'
 import { allowHit, canCaptureLeads, captureHomeLead, email as cleanEmail, text } from '@/lib/crm'
 import { ipBucket } from '@/lib/client-ip'
 import { isDbConfigured } from '@/lib/db'
+import { alertRegistration } from '@/lib/notify'
 import { goals, levels, modes, times, toInternational } from '@/lib/registration'
 import { tracks } from '@/lib/tracks'
 
@@ -56,6 +57,8 @@ export async function POST(req: NextRequest) {
       extra,
     })
     if (!saved) return NextResponse.json({ error: 'Your registration was not saved.' }, { status: 502 })
+    // Sent after the response, so a slow email service never keeps the student waiting.
+    after(() => alertRegistration({ name, email, phone, course: track.name, details: extra }))
     return NextResponse.json({ ok: true })
   } catch (err) {
     console.error('[register] not saved:', err instanceof Error ? err.message : err)
