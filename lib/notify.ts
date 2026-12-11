@@ -9,7 +9,6 @@ export interface Registration {
   email: string
   phone: string
   course: string
-  details: Record<string, string>
 }
 
 /** Sends the alert. Never throws: the registration is already saved by the time this runs. */
@@ -25,7 +24,6 @@ export async function alertRegistration(r: Registration) {
     `WhatsApp: ${r.phone}`,
     `Message them: https://wa.me/${r.phone.replace(/\D/g, '')}`,
     `Email: ${r.email}`,
-    ...Object.entries(r.details).map(([k, v]) => `${k}: ${v}`),
     '',
     'All registrations: https://usmankhizar.com/admin',
   ].join('\n')

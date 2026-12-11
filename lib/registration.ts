@@ -3,11 +3,6 @@
 /** Usman's WhatsApp. `href` needs the international number; `label` is how people in Pakistan write it. */
 export const whatsappNumber = { href: '923001800230', label: '0300 1800230' }
 
-export const levels = ['Complete beginner', 'I know the basics', 'I already do this work'] as const
-export const goals = ['Get a job', 'Freelance and find clients', 'Grow my own business', 'Not sure yet'] as const
-export const times = ['Weekday evenings', 'Weekday mornings', 'Weekends', 'Any time works'] as const
-export const modes = ['Live online', 'In person, when it opens', 'Either one'] as const
-
 /** Where the popup and the waitlist form hand an email to the registration page, so it never goes in the URL. */
 export const PREFILL_KEY = 'training-prefill'
 
@@ -30,9 +25,13 @@ export function toInternational(value: string): string | null {
   return /^[1-9]\d{7,14}$/.test(full) ? `+${full}` : null
 }
 
-export function registrationMessage(name: string, course: string) {
-  return `Hi Usman, I'm ${name}. I just registered for ${course} on usmankhizar.com. Please send me the class details.`
+/** The WhatsApp message the student sends, with everything they typed in the form. */
+export function registrationMessage(r: { name: string; course: string; phone: string; email: string }) {
+  return [`Hi Usman, I want to join: ${r.course}`, '', `Name: ${r.name}`, `WhatsApp: ${r.phone}`, `Email: ${r.email}`].join('\n')
 }
+
+/** Registration page with the course already chosen. */
+export const registerHref = (slug: string) => `/training/register?course=${slug}`
 
 export function whatsappLink(message: string) {
   return `https://wa.me/${whatsappNumber.href}?text=${encodeURIComponent(message)}`

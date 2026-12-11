@@ -16,8 +16,8 @@ export const metadata: Metadata = {
 }
 
 const next = [
-  { title: 'Register', body: 'Pick your skill and tell me your level. It takes about a minute.' },
-  { title: 'Message me on WhatsApp', body: 'The message is written for you. Press send and ask me anything.' },
+  { title: 'Register', body: 'Check your course and add your name, WhatsApp number, and email.' },
+  { title: 'Press send on WhatsApp', body: 'It opens with your details filled in. Ask me anything there too.' },
   { title: 'Get the dates and fee', body: 'You hear them before they go public, then decide if you want to join.' },
 ]
 

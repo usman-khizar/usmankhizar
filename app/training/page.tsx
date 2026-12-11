@@ -8,6 +8,7 @@ import WaitlistForm from '@/components/forms/WaitlistForm'
 import SkillDrum from '@/components/home/SkillDrum'
 import TiltCard from '@/components/home/TiltCard'
 import { canCaptureLeads } from '@/lib/crm'
+import { registerHref } from '@/lib/registration'
 import { tracks } from '@/lib/tracks'
 import '../home.css'
 
@@ -96,6 +97,7 @@ export default function TrainingPage() {
                   <p className="home-fit">{t.hook}</p>
                   <ul className="ticks">{t.learn.map((l) => <li key={l}>{l}</li>)}</ul>
                   <p className="train-build"><strong>You&apos;ll build:</strong> {t.build}.</p>
+                  <Link href={registerHref(t.slug)} className="home-btn train-join" aria-label={`Register for ${t.name}`}>Register Now</Link>
                 </TiltCard>
               ))}
             </div>
