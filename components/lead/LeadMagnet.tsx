@@ -4,27 +4,30 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import SubscribeForm from '@/components/forms/SubscribeForm'
+import TrainingEmailForm from '@/components/forms/TrainingEmailForm'
 import { checkCount } from '@/lib/checklist'
 
-const KEY = 'growth-checklist-popup'
-const QUIET_DAYS = 14
+// The training page has its own offer and its own memory, so seeing one popup never hides the other.
+const CHECKLIST = { key: 'growth-checklist-popup', quietDays: 14 }
+const TRAINING = { key: 'training-popup', quietDays: 3 }
+type Offer = typeof CHECKLIST
 const OPEN_EVENT = 'open-lead-magnet'
 const GHL_FORM = 'https://link.readyondemand.com/widget/form/4pJtCDndQtutaGWLDgEr'
 // Pages where a popup would get in the way of what the visitor came to do.
-const EXCLUDED = ['/contact', '/growth-checklist', '/privacy', '/terms', '/tools/', '/admin', '/admin/']
+const EXCLUDED = ['/contact', '/growth-checklist', '/training/register', '/privacy', '/terms', '/tools/', '/admin', '/admin/']
 
-function recentlySeen() {
+function recentlySeen({ key, quietDays }: Offer) {
   try {
-    const at = Number(localStorage.getItem(KEY))
-    return at > 0 && Date.now() - at < QUIET_DAYS * 86_400_000
+    const at = Number(localStorage.getItem(key))
+    return at > 0 && Date.now() - at < quietDays * 86_400_000
   } catch {
     return false
   }
 }
 
-function markSeen() {
+function markSeen({ key }: Offer) {
   try {
-    localStorage.setItem(KEY, String(Date.now()))
+    localStorage.setItem(key, String(Date.now()))
   } catch {
     // Storage is blocked: the popup may show again on the next visit.
   }
@@ -44,14 +47,16 @@ export default function LeadMagnet({ canSubscribe }: { canSubscribe: boolean }) 
   const dialogRef = useRef<HTMLDialogElement>(null)
   const [open, setOpen] = useState(false)
   const [bar, setBar] = useState(false)
+  const training = path === '/training'
+  const offerType = training ? TRAINING : CHECKLIST
   const excluded = EXCLUDED.some((p) => path === p || (p.endsWith('/') && path.startsWith(p)))
 
   const show = useCallback(() => {
     setBar(false)
     setOpen(true)
-    markSeen()
+    markSeen(offerType)
     if (!dialogRef.current?.open) dialogRef.current?.showModal()
-  }, [])
+  }, [offerType])
 
   useEffect(() => {
     window.addEventListener(OPEN_EVENT, show)
@@ -59,7 +64,7 @@ export default function LeadMagnet({ canSubscribe }: { canSubscribe: boolean }) 
   }, [show])
 
   useEffect(() => {
-    if (excluded || recentlySeen()) return
+    if (excluded || recentlySeen(offerType)) return
     let shown = false
     const started = Date.now()
 
@@ -75,19 +80,22 @@ export default function LeadMagnet({ canSubscribe }: { canSubscribe: boolean }) 
     }
     const onScroll = () => {
       const range = document.documentElement.scrollHeight - window.innerHeight
-      if (range > 0 && window.scrollY / range > 0.55 && Date.now() - started > 12_000) offer()
+      if (range > 0 && window.scrollY / range > (training ? 0.2 : 0.55) && Date.now() - started > (training ? 4_000 : 12_000)) offer()
     }
     const onLeave = (e: MouseEvent) => {
       if (e.clientY <= 0 && !e.relatedTarget && Date.now() - started > 8_000) offer()
     }
+    // People on the training page came to learn, so make the offer early.
+    const timer = training ? window.setTimeout(offer, 8_000) : undefined
     const stop = () => {
+      window.clearTimeout(timer)
       window.removeEventListener('scroll', onScroll)
       document.removeEventListener('mouseout', onLeave)
     }
     window.addEventListener('scroll', onScroll, { passive: true })
     document.addEventListener('mouseout', onLeave)
-    return stop
-  }, [excluded, path, show])
+    return () => { stop(); setBar(false) }
+  }, [excluded, offerType, path, show, training])
 
   function close() {
     dialogRef.current?.close()
@@ -97,9 +105,9 @@ export default function LeadMagnet({ canSubscribe }: { canSubscribe: boolean }) 
     <>
       {bar && !excluded && (
         <div className="lead-bar">
-          <p>Free: the {checkCount}-point Growth Checklist</p>
-          <button type="button" className="home-btn" onClick={show}>Get It</button>
-          <button type="button" className="lead-x" aria-label="Dismiss" onClick={() => { setBar(false); markSeen() }}>×</button>
+          <p>{training ? 'Learn high-paying skills. No fake guru.' : `Free: the ${checkCount}-point Growth Checklist`}</p>
+          <button type="button" className="home-btn" onClick={show}>{training ? 'Save My Seat' : 'Get It'}</button>
+          <button type="button" className="lead-x" aria-label="Dismiss" onClick={() => { setBar(false); markSeen(offerType) }}>×</button>
         </div>
       )}
       <dialog
@@ -115,11 +123,26 @@ export default function LeadMagnet({ canSubscribe }: { canSubscribe: boolean }) 
             <div className="lead-sheets" aria-hidden="true">
               <i /><i /><i><b /><b /><b /><b /></i>
             </div>
-            <h2 id="lead-title">Find where your marketing leaks leads</h2>
-            <p>The Growth Checklist: {checkCount} checks across brand, website, search, CRM, automation, and social. About ten minutes.</p>
+            {training ? (
+              <>
+                <h2 id="lead-title">Learn high&#8209;paying skills from a marketer who doesn&apos;t fake it</h2>
+                <p>No rented cars. No income screenshots. Just live classes, real projects, and honest feedback on your work.</p>
+              </>
+            ) : (
+              <>
+                <h2 id="lead-title">Find where your marketing leaks leads</h2>
+                <p>The Growth Checklist: {checkCount} checks across brand, website, search, CRM, automation, and social. About ten minutes.</p>
+              </>
+            )}
           </div>
           <div className="lead-form">
-            {open && (canSubscribe ? (
+            {open && (training ? (
+              <>
+                <p>SEO, GoHighLevel, websites, AI automation, or social media. Pick yours on the next page. Registering is free.</p>
+                <TrainingEmailForm onDone={close} />
+                <p className="lead-note">I&apos;ll email you about the training. Unsubscribe any time. <Link href="/privacy" onClick={close}>Privacy policy</Link></p>
+              </>
+            ) : canSubscribe ? (
               <>
                 <SubscribeForm list="growth-checklist" buttonLabel="Send Me the Checklist">
                   <p>You&apos;re in. Here is your checklist.</p>

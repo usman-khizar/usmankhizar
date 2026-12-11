@@ -30,5 +30,6 @@ export const forms: Record<string, string> = {
   enquiry: 'Enquiry form',
   'growth-checklist': 'Growth checklist',
   training: 'Training waitlist',
+  'training-registration': 'Course registration',
   newsletter: 'Newsletter',
 }

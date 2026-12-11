@@ -381,6 +381,39 @@ li a {
   .lead-copy h2 { margin-top: 0; padding-right: 32px; }
 }
 
+/* ── Training registration ── */
+
+.lead-email { display: grid; gap: 10px; }
+.lead-email label { font-weight: 600; }
+.lead-email input[type='email'] { width: 100%; padding: 14px; border-radius: 8px; border: 1px solid #8C7F6E; background: #FFFFFF; color: #1A1A1A; font: inherit; }
+.lead-email .home-btn { width: 100%; max-width: none; }
+
+.reg { max-width: 1120px; margin: 0 auto; padding: clamp(40px, 6vw, 80px) 24px; display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: clamp(32px, 5vw, 72px); align-items: start; color: #5C5248; line-height: 1.6; }
+.reg-copy { display: grid; gap: 1.1rem; }
+.reg-copy h1 { font-size: clamp(2rem, 4.2vw, 3rem); }
+.reg-lead { font-size: 1.15rem; }
+.reg strong { color: #1A1A1A; }
+.reg ol { display: grid; gap: 14px; list-style: none; counter-reset: reg; }
+.reg ol li { counter-increment: reg; position: relative; display: grid; padding-left: 46px; }
+.reg ol li::before { content: counter(reg); position: absolute; left: 0; top: 2px; width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; background: #C4533A; color: #FFFFFF; font-weight: 600; }
+.reg a:not(.reg-wa) { color: #A63F29; text-decoration: underline; }
+.reg-form, .reg-done { padding: clamp(22px, 3.4vw, 38px); border: 1px solid #C9BCA8; border-radius: 18px; background: #FFFFFF; }
+.reg-small { font-size: 0.9rem; }
+.reg-done { display: grid; gap: 14px; outline: none; }
+.reg-done h2 { font-family: var(--font-archivo-black), sans-serif; font-weight: 400; font-size: clamp(1.5rem, 3vw, 2.1rem); line-height: 1.15; color: #1A1A1A; }
+.reg-wa { justify-self: start; padding: 15px 28px; border-radius: 10px; background: #0F7A3D; color: #FFFFFF; font-weight: 600; font-size: 1.05rem; text-align: center; }
+.reg-wa:hover { background: #0B6332; }
+.reg-wa:focus-visible { outline: 3px solid #1A1A1A; outline-offset: 3px; }
+a[href^='tel:'], .reg-contact a { white-space: nowrap; }
+@media (max-width: 860px) {
+  .reg { display: flex; flex-direction: column; align-items: stretch; gap: 1.1rem; }
+  /* The form comes before the steps on phones, so nobody has to scroll to find it. */
+  .reg-copy { display: contents; }
+  .reg-copy ol, .reg-contact { order: 1; }
+  .reg-copy ol { margin-top: 1rem; }
+  .reg-wa { justify-self: stretch; }
+}
+
 /* ── Tools ── */
 
 .tool-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: start; }

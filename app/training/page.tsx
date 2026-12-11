@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { ogImages } from '@/lib/og'
 import Image from 'next/image'
+import Link from 'next/link'
 import Navbar from '@/components/layout/Navbar'
 import Footer from '@/components/layout/Footer'
 import WaitlistForm from '@/components/forms/WaitlistForm'
@@ -66,7 +67,7 @@ export default function TrainingPage() {
                 feedback, and finish with work you can show clients or employers.
               </p>
               <div className="home-actions">
-                <a href="#join" className="home-btn">Join the Waitlist</a>
+                <Link href="/training/register" className="home-btn">Register Free</Link>
                 <a href="#tracks" className="home-btn home-btn-ghost">See the Courses</a>
               </div>
             </div>
@@ -139,7 +140,7 @@ export default function TrainingPage() {
         <section id="join" className="home-section home-dark">
           <div className="home-wrap home-learn">
             <div>
-              <h2>Join the waitlist. Get first access.</h2>
+              <h2>Register free. Get first access.</h2>
               <p className="home-lead">
                 The first live class is being planned now. Pick the skill you want. You&apos;ll hear the dates and price before
                 anyone else, and the most-picked skill opens first.

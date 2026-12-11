@@ -33,6 +33,7 @@ const pages = [
   '/services/website-design',
   '/services/reputation-management',
   '/training',
+  '/training/register',
   '/blog',
   '/about',
   '/tools',

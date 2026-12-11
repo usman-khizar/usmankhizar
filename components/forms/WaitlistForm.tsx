@@ -1,11 +1,14 @@
 'use client'
 
+import { useRouter } from 'next/navigation'
 import { useState } from 'react'
+import { PREFILL_KEY } from '@/lib/registration'
 import { trackLead } from '@/lib/track'
 import { tracks } from '@/lib/tracks'
 
-/** Training waitlist. Saves to GHL when connected, otherwise opens a ready-to-send email. */
+/** Saves the email and skill, then opens the registration page with both filled in. */
 export default function WaitlistForm({ canSubscribe }: { canSubscribe: boolean }) {
+  const router = useRouter()
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle')
   const [skill, setSkill] = useState(tracks[0].slug)
 
@@ -29,10 +32,16 @@ export default function WaitlistForm({ canSubscribe }: { canSubscribe: boolean }
     }
     setStatus('success')
     trackLead('training-waitlist')
+    try {
+      sessionStorage.setItem(PREFILL_KEY, JSON.stringify({ email: form.get('email'), skill }))
+    } catch {
+      // They type it again on the next page.
+    }
+    router.push('/training/register')
   }
 
   if (status === 'success') {
-    return <p role="status" className="wait-done">You&apos;re on the list for {name}. I&apos;ll email you the dates and fee before they go public.</p>
+    return <p role="status" className="wait-done">You&apos;re on the list for {name}. Opening your registration…</p>
   }
 
   const picker = (
@@ -62,7 +71,7 @@ export default function WaitlistForm({ canSubscribe }: { canSubscribe: boolean }
         <input id="wait-email" type="email" name="email" required autoComplete="email" placeholder="you@email.com" />
       </div>
       <input type="text" name="company" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: 'absolute', left: -9999, width: 1, height: 1 }} />
-      <button type="submit" className="home-btn" disabled={status === 'loading'}>{status === 'loading' ? 'Saving…' : 'Join the List'}</button>
+      <button type="submit" className="home-btn" disabled={status === 'loading'}>{status === 'loading' ? 'Saving…' : 'Continue to Register'}</button>
       {status === 'error' && <p role="alert">That wasn&apos;t saved. <a href={mail}>Email me instead</a>.</p>}
     </form>
   )
