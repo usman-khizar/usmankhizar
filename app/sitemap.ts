@@ -1,5 +1,7 @@
 import type { MetadataRoute } from 'next'
 import { publishedPosts } from '@/lib/posts'
+import { extraServicePages } from '@/lib/service-content'
+import { resourceChecklists } from '@/lib/resources'
 
 const baseUrl = 'https://usmankhizar.com'
 const lastUpdated = '2026-11-25'
@@ -40,6 +42,7 @@ const pages = [
   '/tools/geo-checker',
   '/tools/hook-analyser',
   '/tools/schema-generator',
+  '/resources',
   '/contact',
   '/privacy',
   '/terms',
@@ -48,6 +51,8 @@ const pages = [
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...pages.map((path) => ({ url: `${baseUrl}${path}`, lastModified: lastUpdated })),
+    ...extraServicePages.map((p) => ({ url: `${baseUrl}/services/${p.slug}`, lastModified: '2026-12-12' })),
+    ...resourceChecklists.map((r) => ({ url: `${baseUrl}/resources/${r.slug}`, lastModified: '2026-12-12' })),
     ...publishedPosts.map((post) => ({ url: `${baseUrl}/blog/${post.slug}`, lastModified: post.date })),
   ]
 }

@@ -5,6 +5,7 @@ import PageHeroSection from '@/components/sections/PageHeroSection'
 import { ServicesVisual } from '@/components/sections/HeroVisuals'
 import FaqBlock from '@/components/sections/FaqBlock'
 import ContactForm from '@/components/forms/ContactForm'
+import PostBody from '@/components/blog/PostBody'
 import type { ServicePageData } from '@/lib/service-pages'
 
 const P = { fontFamily: 'var(--font-lora)', fontSize: '1.03rem', color: '#5C5248', lineHeight: 1.8 } as const
@@ -104,13 +105,14 @@ export default function ServiceDetail({ data }: { data: ServicePageData }) {
         {/* Extra, page-specific section */}
         <section style={{ backgroundColor: '#FFFFFF', padding: 'clamp(56px, 8vw, 96px) 24px' }}>
           <div className="max-w-4xl mx-auto">
-            <h2 className="section-title" style={H2}>{data.extraHeading}</h2>
-            {data.extra.map((p) => <p key={p} style={{ ...P, marginBottom: '1rem' }}>{p}</p>)}
+            {data.extraHeading && <h2 className="section-title" style={H2}>{data.extraHeading}</h2>}
+            {data.extra?.map((p) => <p key={p} style={{ ...P, marginBottom: '1rem' }}>{p}</p>)}
             {data.extraList && (
               <ul style={{ ...P, listStyle: 'disc', paddingLeft: '1.3rem', display: 'grid', gap: '0.5rem', marginTop: '0.5rem' }}>
                 {data.extraList.map((item) => <li key={item}>{item}</li>)}
               </ul>
             )}
+            {data.body && <div className="service-body"><PostBody content={data.body} /></div>}
             <p style={{ ...P, marginTop: '1.5rem' }}>
               Related:{' '}
               {data.related.map((r, i) => (

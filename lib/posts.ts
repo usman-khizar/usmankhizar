@@ -15,6 +15,7 @@ import { aeo } from './post-content/aeo'
 import { informationRetrievalSeo } from './post-content/information-retrieval-seo'
 import { queryFanOut } from './post-content/query-fan-out'
 import { retrievalAugmentedOptimization } from './post-content/retrieval-augmented-optimization'
+import { gohighlevelPricing } from './post-content/gohighlevel-pricing'
 
 export interface FullPost extends Post {
   content: string
@@ -22,6 +23,16 @@ export interface FullPost extends Post {
 }
 
 export const allPosts: FullPost[] = [
+  {
+    slug: 'gohighlevel-pricing',
+    title: 'GoHighLevel Pricing 2026: Plans and Real Monthly Costs',
+    teaser: 'Starter $97, Unlimited $297, Founder $497, plus texts, calls, email, and AI. Every GoHighLevel cost checked on HighLevel’s own pages, with real monthly examples.',
+    category: 'GoHighLevel',
+    readTime: '9 min read',
+    date: '2026-12-12',
+    author: 'Usman Khizar',
+    content: gohighlevelPricing,
+  },
   {
     slug: 'information-retrieval-seo',
     title: 'Information Retrieval SEO: How Search Engines and AI Find Your Content',

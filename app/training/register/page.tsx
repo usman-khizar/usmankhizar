@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import Image from 'next/image'
 import Navbar from '@/components/layout/Navbar'
 import Footer from '@/components/layout/Footer'
 import RegisterForm from '@/components/forms/RegisterForm'
@@ -30,6 +31,9 @@ export default function RegisterPage() {
           <div className="reg-copy">
             <h1 className="section-title">Register for live training</h1>
             <p className="reg-lead">Real skills, practised on real projects, with someone to tell you what to fix.</p>
+            <div className="reg-photo">
+              <Image src="/usman-khizar-teaching.jpg" alt="Usman Khizar speaking into a microphone during a training session" width={1200} height={670} sizes="(max-width: 860px) 92vw, 560px" />
+            </div>
             <p><strong>Registering is free.</strong> You pay nothing today, and you can say no once you see the dates and fee.</p>
             <ol>
               {next.map((s) => <li key={s.title}><strong>{s.title}</strong><span>{s.body}</span></li>)}

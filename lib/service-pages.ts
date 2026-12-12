@@ -19,9 +19,11 @@ export interface ServicePageData {
   includedIntro: string
   included: { title: string; body: string }[]
   process: { title: string; body: string }[]
-  extraHeading: string
-  extra: string[]
+  extraHeading?: string
+  extra?: string[]
   extraList?: string[]
+  /** Longer page-specific copy in the mini-markdown that components/blog/PostBody.tsx renders (headings, lists, tables, links). */
+  body?: string
   related: { label: string; href: string }[]
   faqs: Faq[]
 }
@@ -30,8 +32,8 @@ export interface ServicePageData {
 const gohighlevel: ServicePageData = {
   slug: 'gohighlevel-expert',
   name: 'GoHighLevel Expert',
-  title: 'GoHighLevel Expert and Consultant',
-  description: 'GoHighLevel expert and consultant for setup, CRM pipelines, funnels, calendars, workflows, and automations. Built so every lead is captured, followed up, and tracked.',
+  title: 'GoHighLevel Expert: Hire a HighLevel Specialist',
+  description: 'Hire a Go High Level expert for setup, CRM pipelines, funnels, calendars, workflows, AI, and automations. Built in your own account so every lead is captured, followed up, and tracked.',
   eyebrow: 'GoHighLevel Expert',
   h1: 'GoHighLevel Expert for Setup, Automations, and Follow-Up',
   heroText: 'I set up and fix GoHighLevel accounts so no lead is lost: pipelines, forms, calendars, funnels, workflows, and reporting, built around how your business actually sells.',
@@ -68,10 +70,49 @@ const gohighlevel: ServicePageData = {
     'You don’t always need to start again. Often the fastest win is an audit that finds the workflows causing duplicate messages, the forms that skip the pipeline, and the triggers nobody remembers creating. I document what exists, fix what is broken, and remove what isn’t used.',
     'For agencies, I also build reusable snapshots: a tested set of pipelines, forms, and workflows you can load into each new client sub-account.',
   ],
+  body: `## GoHighLevel services, one page each
+
+Pick the job you need done. Each page explains what is included and how I work.
+
+| Need | Service |
+| A new account built properly | [GoHighLevel setup](/services/gohighlevel-setup) |
+| Follow-up, reminders, and workflows | [GoHighLevel automation](/services/gohighlevel-automation) |
+| A second opinion on an existing account | [GoHighLevel audit](/services/gohighlevel-audit) |
+| Moving from HubSpot, Keap, or spreadsheets | [GoHighLevel migration](/services/gohighlevel-migration) |
+| Connecting other tools | [GoHighLevel integration](/services/gohighlevel-integration) |
+| AI replies, Voice AI, and AI Employee | [GoHighLevel AI](/services/gohighlevel-ai) |
+| Ongoing help and fixes | [GoHighLevel support](/services/gohighlevel-support) |
+| Strategy before you build | [GoHighLevel consultant](/services/gohighlevel-consultant) |
+| Agency snapshots, SaaS mode, white label | [Snapshots](/services/gohighlevel-snapshot), [SaaS mode](/services/gohighlevel-saas-mode), [white label](/services/gohighlevel-white-label) |
+
+## How to hire a Go High Level expert
+
+Before you hire anyone, ask these five questions:
+
+1. **Can you show me a workflow you built and explain why each step is there?** A real expert explains the logic, not just the screens.
+2. **How will you get access?** The safe answer is that you add them as a user with the permissions they need. Never share your agency owner login.
+3. **What happens when a workflow fails?** Listen for testing, error alerts, and documentation.
+4. **Who owns the work at the end?** You should own the account, the snapshots, and the documentation.
+5. **What will this cost each month after setup?** A good expert explains [GoHighLevel pricing](/blog/gohighlevel-pricing), including usage fees, before you start.
+
+## Safe access to your account
+
+I work inside your account. You create a user for me with only the permissions the job needs, and you remove it when we finish. I don’t ask for card details, owner logins, or two-factor codes. If you are an agency, I can work in a single sub-account rather than the whole agency view.
+
+## Do it yourself, or hire an expert?
+
+| Do it yourself if | Hire an expert if |
+| You have time to learn and test | Your leads are waiting while you learn |
+| You need one form and one calendar | You need pipelines, workflows, and integrations together |
+| Mistakes would cost little | A broken workflow would text hundreds of customers |
+| You enjoy building systems | You would rather spend the time selling |
+
+Many clients do both: I build the foundations and record walkthroughs, and their team takes over the day-to-day changes. If you want to learn it yourself, see my [training](/training) and the free [GoHighLevel setup checklist](/resources/gohighlevel-setup-checklist).`,
   related: [
+    { label: 'GoHighLevel pricing', href: '/blog/gohighlevel-pricing' },
+    { label: 'GoHighLevel setup', href: '/services/gohighlevel-setup' },
+    { label: 'GoHighLevel automation', href: '/services/gohighlevel-automation' },
     { label: 'AI automation', href: '/services/ai-automation' },
-    { label: 'Website design', href: '/services/website-design' },
-    { label: 'Reputation management', href: '/services/reputation-management' },
     { label: 'Training', href: '/training' },
   ],
   faqs: [
@@ -80,6 +121,7 @@ const gohighlevel: ServicePageData = {
     { q: 'Can you fix my existing GoHighLevel account?', a: 'Yes. I audit the account, document what each workflow and form does, fix duplicates and broken triggers, and remove what is no longer used, before adding anything new.' },
     { q: 'Do you build GoHighLevel snapshots for agencies?', a: 'Yes. I build tested snapshots of pipelines, forms, and workflows that an agency can load into each new client sub-account.' },
     { q: 'Do you teach GoHighLevel?', a: 'Yes. Every setup includes a recorded walkthrough, and I also teach GoHighLevel as part of my training for students and teams.' },
+    { q: 'Where can I hire a Go High Level expert?', a: 'Freelance sites such as Upwork, HighLevel’s own community, and specialists with their own sites. Whoever you choose, ask how they get access, how they test, and who owns the work afterwards.' },
   ],
 }
 

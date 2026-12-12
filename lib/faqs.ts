@@ -250,6 +250,14 @@ export const searchAtlasExtraFaqs: Faq[] = [
 
 // FAQs for blog posts written as plain text (the long-form posts have their own).
 export const postFaqs: Record<string, Faq[]> = {
+  'gohighlevel-pricing': [
+    { q: 'How much does GoHighLevel cost per month?', a: 'GoHighLevel costs $97 a month for Starter, $297 for Unlimited, and $497 for Founder (December 2026). Usage such as texts, calls, emails, and AI is charged on top.' },
+    { q: 'Does GoHighLevel have a free trial?', a: 'Yes, a 14-day free trial. Billing starts when it ends, and some usage, such as texts and calls, may be charged during the trial.' },
+    { q: 'Is there a cheaper GoHighLevel plan than $97?', a: 'Not directly from HighLevel. Paying yearly lowers Starter to $970 a year. Some agencies resell sub-accounts at their own prices through SaaS mode.' },
+    { q: 'What is the difference between GoHighLevel Starter and Unlimited?', a: 'Starter allows up to three sub-accounts. Unlimited allows unlimited sub-accounts and adds a white-label desktop app, basic API access, and rebilling of usage at cost.' },
+    { q: 'Why is my GoHighLevel bill higher than my plan?', a: 'Because texts, calls, phone numbers, emails, A2P registration, AI, and premium workflow actions are billed by use on top of the subscription.' },
+    { q: 'How much does GoHighLevel AI cost?', a: 'AI Employee costs $50 a month per sub-account for Growth or $97 for Unlimited, with a $20 Starter option on the Founder plan. Pay-per-use Voice AI starts at $0.045 a minute plus voice, model, and phone costs.' },
+  ],
   'information-retrieval-seo': [
     { q: 'What is information retrieval in SEO?', a: 'Information retrieval is how a search system finds the documents that best match a query. In SEO it means making your pages easy to crawl, retrieve for the right queries, rank, and quote, whether the system is Google or an AI assistant like ChatGPT.' },
     { q: 'What is retrieval optimization?', a: 'Retrieval optimization is making sure your content survives the retrieval step of search and AI search: the page is crawlable and indexed, uses the words your audience searches with, and has sections that each answer one question clearly.' },

@@ -123,7 +123,7 @@ export default function TrainingPage() {
         <section className="home-section home-tint">
           <div className="home-wrap home-about rise">
             <div className="home-about-photo">
-              <Image src="/usman-khizar.jpg" alt="Usman Khizar" fill sizes="(max-width: 860px) 80vw, 360px" />
+              <Image src="/usman-khizar-speaking.jpg" alt="Usman Khizar speaking into a microphone while teaching a class" fill sizes="(max-width: 860px) 80vw, 360px" />
             </div>
             <div>
               <h2>Learn from someone who does this for real clients</h2>
@@ -132,7 +132,7 @@ export default function TrainingPage() {
                 I use on client work: search, websites, CRM, automation, and content.
               </p>
               <p>
-                <strong>This is not for you</strong> if you want a certificate without doing the work, or a shortcut to overnight
+                <strong>This is not for you</strong>{' '}if you want a certificate without doing the work, or a shortcut to overnight
                 income. It is for you if you&apos;re ready to make something, hear what&apos;s wrong with it, and make it better.
               </p>
             </div>
