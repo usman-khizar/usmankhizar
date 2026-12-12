@@ -4,7 +4,6 @@ import type { Metadata } from 'next'
 import { ogImages } from '@/lib/og'
 import ContactForm from '@/components/forms/ContactForm'
 import Link from 'next/link'
-import { serviceMenu } from '@/lib/service-menu'
 import Navbar from '@/components/layout/Navbar'
 import Footer from '@/components/layout/Footer'
 import EmailCapture from '@/components/sections/EmailCapture'
@@ -115,6 +114,9 @@ export default function ServicesPage() {
                 </div>
               </div>
             ))}
+            <p style={{ ...bodyText, fontSize: '0.98rem', marginBottom: '1rem', maxWidth: 820 }}>
+              Already on GoHighLevel? I can <Link href="/services/gohighlevel-setup" style={linkStyle}>set it up properly</Link>, <Link href="/services/gohighlevel-audit" style={linkStyle}>audit an existing account</Link>, or build the <Link href="/services/gohighlevel-automation" style={linkStyle}>follow-up automations</Link>. Before you sign up, read my <Link href="/blog/gohighlevel-pricing" style={linkStyle}>GoHighLevel pricing guide</Link>. For enquiries that need answering at any hour, see the <Link href="/services/ai-receptionist" style={linkStyle}>AI receptionist</Link> and <Link href="/services/whatsapp-automation" style={linkStyle}>WhatsApp automation</Link>.
+            </p>
             <p style={{ fontFamily: 'var(--font-dm-sans)', fontSize: '0.95rem', color: '#5C5248' }}>
               Specialist SEO:{' '}
               {specialistSeo.map((s, i) => (
@@ -123,32 +125,6 @@ export default function ServicesPage() {
                   {i < specialistSeo.length - 1 ? ' · ' : ''}
                 </span>
               ))}
-            </p>
-          </div>
-        </section>
-
-        <section id="automation-services" style={{ backgroundColor: '#F5F0E8', padding: 'clamp(60px, 8vw, 100px) 24px' }}>
-          <div className="max-w-6xl mx-auto">
-            <h2 className="section-title" style={{ fontSize: 'clamp(1.6rem, 3vw, 2.4rem)', marginBottom: '1rem' }}>
-              AI, Automation, GoHighLevel, and CRM Services
-            </h2>
-            <p style={{ ...bodyText, marginBottom: '2.5rem', maxWidth: 760 }}>
-              Each of these has its own page explaining what is included, what it costs to run, and how I work. Start with the one closest to your problem.
-            </p>
-            <div className="service-menu-grid">
-              {serviceMenu.map((g) => (
-                <div key={g.title}>
-                  <h3>{g.title}</h3>
-                  <ul>
-                    {g.links.map((l) => (
-                      <li key={l.href}><Link href={l.href}>{l.label}</Link></li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </div>
-            <p style={{ fontFamily: 'var(--font-dm-sans)', fontSize: '0.95rem', color: '#5C5248', marginTop: '2rem' }}>
-              Comparing costs? Read the <Link href="/blog/gohighlevel-pricing" style={linkStyle}>GoHighLevel pricing guide</Link> or use the free <Link href="/resources/gohighlevel-setup-checklist" style={linkStyle}>GoHighLevel setup checklist</Link>.
             </p>
           </div>
         </section>

@@ -75,10 +75,6 @@ export default function Footer() {
                 { label: 'E-commerce SEO', href: '/services/ecommerce-seo' },
                 { label: 'GoHighLevel Expert', href: '/services/gohighlevel-expert' },
                 { label: 'AI Automation', href: '/services/ai-automation' },
-                { label: 'AI Voice Agents', href: '/services/ai-voice-agents' },
-                { label: 'WhatsApp Automation', href: '/services/whatsapp-automation' },
-                { label: 'CRM Setup', href: '/services/crm-setup' },
-                { label: 'Workflow Automation', href: '/services/workflow-automation' },
                 { label: 'Website Design', href: '/services/website-design' },
                 { label: 'Reputation Management', href: '/services/reputation-management' },
               ].map((item) => (

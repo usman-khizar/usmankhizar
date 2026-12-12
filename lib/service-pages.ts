@@ -82,6 +82,7 @@ Pick the job you need done. Each page explains what is included and how I work.
 | Connecting other tools | [GoHighLevel integration](/services/gohighlevel-integration) |
 | AI replies, Voice AI, and AI Employee | [GoHighLevel AI](/services/gohighlevel-ai) |
 | Ongoing help and fixes | [GoHighLevel support](/services/gohighlevel-support) |
+| Selling courses or memberships | [GoHighLevel courses](/services/gohighlevel-courses) |
 | Strategy before you build | [GoHighLevel consultant](/services/gohighlevel-consultant) |
 | Agency snapshots, SaaS mode, white label | [Snapshots](/services/gohighlevel-snapshot), [SaaS mode](/services/gohighlevel-saas-mode), [white label](/services/gohighlevel-white-label) |
 
@@ -174,9 +175,24 @@ const aiAutomation: ServicePageData = {
     'Google Sheets, Airtable, or a database for data',
     'Slack, WhatsApp, or email for alerts and approvals',
   ],
+  body: `## Where AI automation pays off first
+
+Most of my automation work falls into a few jobs. Each has its own page with what is included and what it costs to run.
+
+**Answering and booking.** If calls and messages go unanswered, start with an [AI receptionist](/services/ai-receptionist) for the phone, an [AI chatbot](/services/ai-chatbots) for your website, or [WhatsApp automation](/services/whatsapp-automation) if that is where your customers message you. All three can book straight into your calendar with [AI appointment booking](/services/ai-appointment-booking).
+
+**Following up.** Most lost leads simply never hear back. An [AI follow-up system](/services/ai-follow-up-system) chases new enquiries, open quotes, and no-shows, and stops the moment someone replies. For newsletters and nurture, see [email and SMS marketing](/services/email-sms-marketing).
+
+**Connecting your tools.** When data is copied between apps by hand, [workflow automation](/services/workflow-automation) removes it. I build in [n8n](/services/n8n-automation), [Make](/services/make-automation), or [Zapier](/services/zapier-automation), and write [custom API integrations](/services/api-integration) when no connector exists.
+
+**Voice agents.** For custom phone agents, I work with [Vapi](/services/vapi-integration) and [Retell AI](/services/retell-ai-setup). Read [AI voice agents](/services/ai-voice-agents) first to see which job you need.
+
+## Start with one automation
+
+I don't recommend automating everything at once. Pick the task that costs the most time or loses the most leads, automate it well, and measure it for a month. Then choose the next one.`,
   related: [
     { label: 'GoHighLevel expert', href: '/services/gohighlevel-expert' },
-    { label: 'Website design', href: '/services/website-design' },
+    { label: 'CRM setup', href: '/services/crm-setup' },
     { label: 'What is a marketing engineer?', href: '/blog/marketing-engineer' },
     { label: 'Training', href: '/training' },
   ],
@@ -237,6 +253,9 @@ const websiteDesign: ServicePageData = {
     'GoHighLevel sites and funnels: simplest when your CRM already lives in HighLevel',
   ],
   related: [
+    { label: 'Sales funnel builder', href: '/services/sales-funnel-builder' },
+    { label: 'Lead generation funnel', href: '/services/lead-generation-funnel' },
+    { label: 'Landing page checklist', href: '/resources/landing-page-checklist' },
     { label: 'Technical SEO', href: '/services/seo-consulting/technical-seo' },
     { label: 'GoHighLevel expert', href: '/services/gohighlevel-expert' },
     { label: 'AI automation', href: '/services/ai-automation' },
@@ -301,6 +320,8 @@ const reputation: ServicePageData = {
     'Never post reviews from staff, family, or yourself',
   ],
   related: [
+    { label: 'Local SEO checklist', href: '/resources/local-seo-checklist' },
+    { label: 'GoHighLevel automation', href: '/services/gohighlevel-automation' },
     { label: 'Local SEO', href: '/services/local-seo-specialist' },
     { label: 'GoHighLevel expert', href: '/services/gohighlevel-expert' },
     { label: 'AI citation monitoring', href: '/services/geo-consulting/citation-monitoring' },
