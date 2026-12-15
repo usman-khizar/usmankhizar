@@ -5,8 +5,9 @@ import { automationPages } from './automation'
 import { crmPages } from './crm'
 import { industryPages } from './industries'
 import { locationPages } from './locations'
+import { adsPages } from './ads'
 
-export const extraServicePages: ServicePageData[] = [...gohighlevelPages, ...voicePages, ...automationPages, ...crmPages, ...industryPages, ...locationPages]
+export const extraServicePages: ServicePageData[] = [...gohighlevelPages, ...voicePages, ...automationPages, ...crmPages, ...industryPages, ...locationPages, ...adsPages]
 
 export function getServicePage(slug: string) {
   return extraServicePages.find((p) => p.slug === slug)
