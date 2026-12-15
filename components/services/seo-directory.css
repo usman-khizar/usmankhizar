@@ -1,0 +1,11 @@
+/* Industry and city SEO directory */
+.seo-dir { background: #FFFFFF; padding: clamp(48px, 7vw, 80px) 24px; border-top: 1px solid #E6DCCB; }
+.seo-dir-wrap { max-width: 900px; margin: 0 auto; font-family: var(--font-dm-sans), system-ui, sans-serif; }
+.seo-dir h2 { font-family: var(--font-archivo-black), system-ui, sans-serif; font-size: clamp(1.5rem, 3vw, 2.1rem); color: #1A1A1A; margin-bottom: 0.5rem; }
+.seo-dir > div > p { color: #5C5248; margin-bottom: 1.5rem; }
+.seo-dir-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 40px; }
+.seo-dir h3 { font-weight: 700; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: #A8432D; margin-bottom: 0.6rem; }
+.seo-dir ul { display: grid; gap: 0.45rem; }
+.seo-dir a { color: #1A1A1A; text-decoration: underline; text-decoration-color: #C9BCA8; text-underline-offset: 3px; }
+.seo-dir a:hover { text-decoration-color: #C4533A; }
+@media (max-width: 600px) { .seo-dir-cols { grid-template-columns: minmax(0, 1fr); } }

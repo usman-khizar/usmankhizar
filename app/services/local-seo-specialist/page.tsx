@@ -1,3 +1,4 @@
+import SeoDirectory from '@/components/services/SeoDirectory'
 import FaqBlock from '@/components/sections/FaqBlock'
 import { localSeoExtraFaqs } from '@/lib/faqs'
 import type { Metadata } from 'next'
@@ -161,6 +162,7 @@ export default function LocalSeoSpecialistPage() {
             <Link href="/contact" className="btn-primary">Work with a local SEO specialist →</Link>
           </div>
         </section>
+        <SeoDirectory />
         <FaqBlock items={faqs} />
       </main>
       <Footer />

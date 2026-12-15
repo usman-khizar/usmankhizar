@@ -16,6 +16,7 @@ import { informationRetrievalSeo } from './post-content/information-retrieval-se
 import { queryFanOut } from './post-content/query-fan-out'
 import { retrievalAugmentedOptimization } from './post-content/retrieval-augmented-optimization'
 import { gohighlevelPricing } from './post-content/gohighlevel-pricing'
+import { shopifySeoCost } from './post-content/shopify-seo-cost'
 
 export interface FullPost extends Post {
   content: string
@@ -23,6 +24,16 @@ export interface FullPost extends Post {
 }
 
 export const allPosts: FullPost[] = [
+  {
+    slug: 'true-cost-of-ignoring-shopify-seo',
+    title: 'The True Cost of Ignoring Shopify SEO (and What to Fix First)',
+    teaser: 'Skipping SEO on a Shopify store means paying for almost every visitor. What it really costs, five common problems, and the fixes to make first.',
+    category: 'SEO',
+    readTime: '6 min read',
+    date: '2026-12-15',
+    author: 'Usman Khizar',
+    content: shopifySeoCost,
+  },
   {
     slug: 'gohighlevel-pricing',
     title: 'GoHighLevel Pricing 2026: Plans and Real Monthly Costs',

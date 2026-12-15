@@ -3,6 +3,7 @@
 
 export const covers = [
   { slug: 'gohighlevel-pricing', category: 'GoHighLevel', title: 'GoHighLevel Pricing 2026', kicker: 'Plans, usage costs, and what you really pay', tags: ['Starter $97', 'Unlimited $297', 'Founder $497', 'Usage fees'] },
+  { slug: 'true-cost-of-ignoring-shopify-seo', category: 'E-commerce SEO', title: 'The True Cost of Ignoring Shopify SEO', kicker: 'What it costs, and what to fix first', tags: ['Product pages', 'Collections', 'Site speed', 'Structured data'] },
   { slug: 'best-off-page-seo-checker', category: 'SEO', title: '10 Best Off-Page SEO Checkers', kicker: 'Free and paid tools for backlinks, authority, and mentions', tags: ['Backlinks', 'Referring domains', 'Brand mentions', 'Lost links'] },
   { slug: 'best-generative-engine-optimization-tools', category: 'GEO', title: 'Best GEO Tools for 2026', kicker: 'Track your brand in ChatGPT and AI Overviews', tags: ['ChatGPT', 'AI Overviews', 'Perplexity', 'Gemini'] },
   { slug: 'how-to-rank-in-chatgpt', category: 'AI search', title: 'How to Rank in ChatGPT', kicker: 'Get your brand cited in AI answers', tags: ['OAI-SearchBot', 'Direct answers', 'Original facts', 'Brand mentions'] },

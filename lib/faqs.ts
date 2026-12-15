@@ -250,6 +250,13 @@ export const searchAtlasExtraFaqs: Faq[] = [
 
 // FAQs for blog posts written as plain text (the long-form posts have their own).
 export const postFaqs: Record<string, Faq[]> = {
+  'true-cost-of-ignoring-shopify-seo': [
+    { q: 'Is Shopify good for SEO?', a: 'Yes, as a starting point. Shopify gives clean URLs, an automatic sitemap, and canonical tags. Rankings still depend on unique product and collection content, site speed, structured data, and links.' },
+    { q: 'What happens if I ignore SEO on my Shopify store?', a: 'You rely on paid ads, marketplaces, and social media for almost every visitor, so each sale carries an acquisition cost and traffic stops when the spending stops.' },
+    { q: 'What should I fix first for Shopify SEO?', a: 'Unique titles and meta descriptions, rewritten descriptions for your best products, helpful text on your main collection pages, fewer apps and smaller images, and product structured data.' },
+    { q: 'Does Shopify create duplicate content?', a: 'It can show the same product at more than one URL, such as inside a collection path. Shopify adds canonical tags to point to the main URL, but make sure your theme and apps link to that main version.' },
+    { q: 'How long does Shopify SEO take to work?', a: 'Fixes to existing product and collection pages can show results within a few months. Ranking for competitive category searches usually takes longer and needs content and links.' },
+  ],
   'gohighlevel-pricing': [
     { q: 'How much does GoHighLevel cost per month?', a: 'GoHighLevel costs $97 a month for Starter, $297 for Unlimited, and $497 for Founder (December 2026). Usage such as texts, calls, emails, and AI is charged on top.' },
     { q: 'Does GoHighLevel have a free trial?', a: 'Yes, a 14-day free trial. Billing starts when it ends, and some usage, such as texts and calls, may be charged during the trial.' },

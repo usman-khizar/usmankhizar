@@ -1,3 +1,4 @@
+import SeoDirectory from '@/components/services/SeoDirectory'
 import { faqSchema as buildFaqSchema } from '@/components/sections/FaqBlock'
 import { extraFaqs } from '@/lib/faqs-extra'
 import type { Metadata } from 'next'
@@ -255,6 +256,7 @@ export default function SEOConsultingPage() {
           </div>
         </section>
 
+        <SeoDirectory />
         <EmailCapture />
       </main>
       <Footer />
