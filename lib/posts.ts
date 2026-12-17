@@ -17,6 +17,9 @@ import { queryFanOut } from './post-content/query-fan-out'
 import { retrievalAugmentedOptimization } from './post-content/retrieval-augmented-optimization'
 import { gohighlevelPricing } from './post-content/gohighlevel-pricing'
 import { shopifySeoCost } from './post-content/shopify-seo-cost'
+import { healthcareSeoServices } from './post-content/healthcare-seo-services'
+import { medicalSeoGuide } from './post-content/medical-seo-guide'
+import { healthcareSeoAgency } from './post-content/healthcare-seo-agency'
 
 export interface FullPost extends Post {
   content: string
@@ -24,6 +27,36 @@ export interface FullPost extends Post {
 }
 
 export const allPosts: FullPost[] = [
+  {
+    slug: 'what-are-healthcare-seo-services',
+    title: 'What Are Healthcare SEO Services? What You Get and What to Avoid',
+    teaser: 'The 7 services that help clinics and practices rank on Google, Maps, and AI search, why health SEO has stricter rules, and what you should never pay for.',
+    category: 'Healthcare SEO',
+    readTime: '7 min read',
+    date: '2026-12-17',
+    author: 'Usman Khizar',
+    content: healthcareSeoServices,
+  },
+  {
+    slug: 'medical-seo-guide',
+    title: 'Medical SEO: How Clinics and Practices Rank on Google and AI Search',
+    teaser: 'A step-by-step medical SEO guide: local listings, treatment pages, E-E-A-T, technical basics, links, and the advertising and privacy rules to respect.',
+    category: 'Healthcare SEO',
+    readTime: '8 min read',
+    date: '2026-12-17',
+    author: 'Usman Khizar',
+    content: medicalSeoGuide,
+  },
+  {
+    slug: 'how-to-choose-a-healthcare-seo-agency',
+    title: 'How to Choose a Healthcare SEO Agency: 8 Questions and the Red Flags',
+    teaser: 'Agency, consultant, or in-house? The questions to ask a healthcare SEO provider, the red flags that should end the call, and what drives the cost.',
+    category: 'Healthcare SEO',
+    readTime: '6 min read',
+    date: '2026-12-17',
+    author: 'Usman Khizar',
+    content: healthcareSeoAgency,
+  },
   {
     slug: 'true-cost-of-ignoring-shopify-seo',
     title: 'The True Cost of Ignoring Shopify SEO (and What to Fix First)',

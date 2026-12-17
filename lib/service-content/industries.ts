@@ -233,7 +233,7 @@ export const industryPages: ServicePageData[] = [
     extra: [
       'Business buyers increasingly ask AI tools to shortlist suppliers and explain options. Clear, specific pages that answer buyer questions, plus mentions on industry sites, help your company appear in those answers as well as in Google.',
     ],
-    related: [{ label: 'SEO for manufacturers', href: '/services/seo-for-manufacturers' }, { label: 'SaaS SEO', href: '/services/saas-seo' }, { label: 'GEO consulting', href: '/services/geo-consulting' }, ...seoLinks],
+    related: [{ label: 'Healthcare SEO services', href: '/services/healthcare-seo-services' }, { label: 'SEO for manufacturers', href: '/services/seo-for-manufacturers' }, { label: 'SaaS SEO', href: '/services/saas-seo' }, { label: 'GEO consulting', href: '/services/geo-consulting' }, ...seoLinks],
     faqs: [
       { q: 'How is B2B SEO different from B2C SEO?', a: 'B2B SEO targets fewer, higher-value searches, longer sales cycles, and several decision-makers. It focuses on qualified leads and content that builds trust over time, rather than maximum traffic.' },
       { q: 'What content works best for B2B SEO?', a: 'Pages for the problems you solve, use-case and industry pages, honest comparisons, case studies, and expert guides that answer buyer questions at each stage of research.' },

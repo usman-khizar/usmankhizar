@@ -250,6 +250,27 @@ export const searchAtlasExtraFaqs: Faq[] = [
 
 // FAQs for blog posts written as plain text (the long-form posts have their own).
 export const postFaqs: Record<string, Faq[]> = {
+  'what-are-healthcare-seo-services': [
+    { q: 'What are healthcare SEO services?', a: 'Healthcare SEO services help clinics, practices, and health brands show up on Google, Google Maps, and AI tools when patients search for treatments, conditions, or providers. They include local SEO, on-page SEO, medical content, E-E-A-T signals, technical SEO, structured data, and reviews.' },
+    { q: 'Why is SEO different for healthcare?', a: 'Google treats health as a "Your Money or Your Life" topic and looks harder for expertise and trust. Health advertising rules and patient privacy also limit what practices can claim and track.' },
+    { q: 'What is healthcare local SEO?', a: 'Healthcare local SEO helps a practice rank in Google Maps and local results for searches like "dentist near me". It covers Google Business Profiles for locations and practitioners, consistent listings, and reviews.' },
+    { q: 'Who offers SEO services for healthcare practices?', a: 'Specialist healthcare SEO agencies, general SEO agencies and consultants with healthcare experience, and in-house marketers. Ask any provider how they handle clinical review, privacy, and reporting on bookings.' },
+    { q: 'What should healthcare SEO services not include?', a: 'Guaranteed rankings, bulk AI content without clinical review, fake or incentivised reviews, copied treatment descriptions, and tracking that sends health information to ad platforms.' },
+  ],
+  'medical-seo-guide': [
+    { q: 'What is medical SEO?', a: 'Medical SEO is search engine optimisation for doctors, clinics, dentists, therapists, and hospitals. It helps patients find a provider on Google, Google Maps, and AI tools, with content accurate enough for a health topic.' },
+    { q: 'What is the first step in medical SEO?', a: 'For most practices, local SEO: a complete Google Business Profile for every location, a clear plan for practitioner listings, consistent details across directories, and a steady flow of reviews.' },
+    { q: 'What is E-E-A-T in medical SEO?', a: 'Experience, expertise, authoritativeness, and trust. On a medical site it means named and qualified authors or reviewers, review dates, reliable sources, clear practice details, and no exaggerated claims.' },
+    { q: 'What schema should a medical website use?', a: 'Common types are MedicalClinic, Dentist, Physician, and MedicalOrganization for the practice, plus FAQPage where the page has real questions and answers.' },
+    { q: 'How long does medical SEO take?', a: 'Profile and page fixes can bring more calls within a few months. Ranking for competitive treatments in large cities usually takes six months or more.' },
+  ],
+  'how-to-choose-a-healthcare-seo-agency': [
+    { q: 'How do I choose a healthcare SEO agency?', a: 'Pick one that understands medical content rules, builds clinical review into its process, can show relevant work, explains its first 90 days, and reports on bookings rather than just rankings.' },
+    { q: 'What questions should I ask a medical SEO agency?', a: 'Who writes and reviews medical content, how they protect patient privacy in tracking, what they will do first, how they build links, what they report on, and what the contract terms are.' },
+    { q: 'What are red flags in a healthcare SEO agency?', a: 'Guaranteed rankings, cheap bulk content, fake reviews, keeping your accounts in their name, and reports with no enquiry or booking numbers.' },
+    { q: 'How much does a healthcare SEO agency cost?', a: 'It varies with the number of locations, practitioners, and treatments, how competitive your area is, and how much content is needed. Starting with an audit and one focused goal keeps costs down.' },
+    { q: 'Is a healthcare SEO consultant better than an agency?', a: 'It depends on size. A consultant often suits a single clinic or small group that wants senior attention. Large groups and health systems may need an agency or in-house team for volume.' },
+  ],
   'true-cost-of-ignoring-shopify-seo': [
     { q: 'Is Shopify good for SEO?', a: 'Yes, as a starting point. Shopify gives clean URLs, an automatic sitemap, and canonical tags. Rankings still depend on unique product and collection content, site speed, structured data, and links.' },
     { q: 'What happens if I ignore SEO on my Shopify store?', a: 'You rely on paid ads, marketplaces, and social media for almost every visitor, so each sale carries an acquisition cost and traffic stops when the spending stops.' },
