@@ -250,6 +250,14 @@ export const searchAtlasExtraFaqs: Faq[] = [
 
 // FAQs for blog posts written as plain text (the long-form posts have their own).
 export const postFaqs: Record<string, Faq[]> = {
+  'automated-seo-software': [
+    { q: 'What is the best automated SEO software?', a: 'For most businesses, Semrush or Ahrefs, because they automate audits, rank tracking, alerts, and reports in one place. To push on-page fixes live without a developer, Search Atlas or Alli AI. For free automation, Google Search Console with Looker Studio.' },
+    { q: 'Can SEO be fully automated?', a: 'No. Software can automate checking, tracking, reporting, and some on-page changes, but strategy, content quality, link building, and approving changes still need a person.' },
+    { q: 'Is automated SEO safe?', a: 'Automated monitoring and reporting are safe. Automated publishing and link building are risky: unreviewed content made mainly to rank and automated link schemes go against Google’s spam policies.' },
+    { q: 'What is the difference between SEO automation tools and an SEO automation platform?', a: 'A tool usually automates one job, like crawling or rank tracking. A platform combines several jobs, such as audits, tracking, content, and reporting, and some platforms can also push changes to your site.' },
+    { q: 'Is there free automated SEO software?', a: 'Yes. Google Search Console sends issue alerts, Looker Studio builds self-updating reports from it, Ahrefs Webmaster Tools is free for sites you verify, and Screaming Frog crawls up to 500 URLs free.' },
+    { q: 'Will automated SEO tools replace an SEO consultant?', a: 'They replace repetitive tasks, not judgement. Tools find problems and track results. Someone still has to decide what matters, prioritise the work, and check that changes help the business.' },
+  ],
   'what-are-healthcare-seo-services': [
     { q: 'What are healthcare SEO services?', a: 'Healthcare SEO services help clinics, practices, and health brands show up on Google, Google Maps, and AI tools when patients search for treatments, conditions, or providers. They include local SEO, on-page SEO, medical content, E-E-A-T signals, technical SEO, structured data, and reviews.' },
     { q: 'Why is SEO different for healthcare?', a: 'Google treats health as a "Your Money or Your Life" topic and looks harder for expertise and trust. Health advertising rules and patient privacy also limit what practices can claim and track.' },

@@ -20,6 +20,7 @@ import { shopifySeoCost } from './post-content/shopify-seo-cost'
 import { healthcareSeoServices } from './post-content/healthcare-seo-services'
 import { medicalSeoGuide } from './post-content/medical-seo-guide'
 import { healthcareSeoAgency } from './post-content/healthcare-seo-agency'
+import { automatedSeoSoftware } from './post-content/automated-seo-software'
 
 export interface FullPost extends Post {
   content: string
@@ -27,6 +28,16 @@ export interface FullPost extends Post {
 }
 
 export const allPosts: FullPost[] = [
+  {
+    slug: 'automated-seo-software',
+    title: '10 Best Automated SEO Software Tools (and What Not to Automate)',
+    teaser: 'Which SEO automation tools only monitor and which actually fix things: Semrush, Ahrefs, Search Atlas, Screaming Frog, and more, plus free options and DIY workflows.',
+    category: 'SEO',
+    readTime: '9 min read',
+    date: '2026-12-17',
+    author: 'Usman Khizar',
+    content: automatedSeoSoftware,
+  },
   {
     slug: 'what-are-healthcare-seo-services',
     title: 'What Are Healthcare SEO Services? What You Get and What to Avoid',

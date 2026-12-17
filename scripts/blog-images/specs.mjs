@@ -2,6 +2,7 @@
 // Keep infographic text in step with the post it illustrates; it is a summary of that post, not new claims.
 
 export const covers = [
+  { slug: 'automated-seo-software', category: 'SEO tools', title: 'Best Automated SEO Software', kicker: 'What to automate, and what not to', tags: ['Site audits', 'Rank tracking', 'On-page fixes', 'Reports'] },
   { slug: 'what-are-healthcare-seo-services', category: 'Healthcare SEO', title: 'What Are Healthcare SEO Services?', kicker: 'What you get, and what to avoid', tags: ['Local SEO', 'Treatment pages', 'E-E-A-T', 'Reviews'] },
   { slug: 'medical-seo-guide', category: 'Healthcare SEO', title: 'Medical SEO, Step by Step', kicker: 'Rank on Google, Maps, and AI search', tags: ['Google Business Profile', 'Treatment pages', 'Schema', 'Privacy'] },
   { slug: 'how-to-choose-a-healthcare-seo-agency', category: 'Healthcare SEO', title: 'Choosing a Healthcare SEO Agency', kicker: '8 questions and the red flags', tags: ['Clinical review', 'Reporting', 'Contracts', 'Cost'] },
