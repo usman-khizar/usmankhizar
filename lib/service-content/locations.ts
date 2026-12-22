@@ -39,6 +39,77 @@ function remoteFaqs(city: string) {
 
 export const locationPages: ServicePageData[] = [
   {
+    slug: 'seo-services-new-york',
+    name: 'SEO Consultant for New York Businesses',
+    title: 'SEO Services New York: Work With One Senior Consultant',
+    description: 'SEO services for New York businesses from an independent internet marketing and SEO consultant. Local, technical, content, and AI search, delivered remotely with a written plan.',
+    eyebrow: 'SEO Services · New York',
+    h1: 'SEO Services for New York Businesses, Without the Agency Layers',
+    heroText: 'New York is one of the hardest places to be found on Google. I help NYC businesses win the specific searches that bring customers, in the boroughs and markets they really serve. You work with me directly, not an account manager.',
+    cta: 'Get My New York SEO Plan',
+    whatHeading: 'What do SEO services for New York businesses include?',
+    what: [
+      'SEO services for New York businesses help you appear when people search Google, Google Maps, and AI tools for what you sell. That includes local SEO for neighborhoods and boroughs, pages for each service, technical fixes, content, reviews, and links from relevant sites.',
+      'I’m an independent internet marketing and SEO consultant working remotely. I don’t have a New York office, and I won’t pretend to. What you get is one experienced person who plans the work, does it with you or your team, and explains what happened each month.',
+    ],
+    forYou: [
+      'You’re a New York business paying for every lead through ads',
+      'National brands and directories fill the first page for your main keyword',
+      'You show up on Google Maps near your address but nowhere else you serve',
+      'You’ve paid an agency and still can’t say what they did',
+      'You sell nationally from New York and don’t need “near me” searches at all',
+    ],
+    includedHeading: 'What’s included in New York SEO services',
+    includedIntro: 'Scoped to how your customers search, not a fixed package.',
+    included,
+    process,
+    extraHeading: 'How to compete on Google in New York',
+    extra: [
+      'Don’t start with “lawyer New York” or “dentist NYC”. Those results are crowded with directories, publishers, and firms with years of links. Start where the need is precise: the service, the type of customer, the neighborhood, the language, or the urgency. Those searches are smaller, easier to win, and closer to a sale.',
+      'Google Maps results change from block to block. A strong profile in Astoria may be invisible in Park Slope. So we agree which areas are worth winning, build evidence that you serve them, and measure from those places instead of from one search in your office.',
+    ],
+    body: `## Which SEO service does your New York business need?
+
+| Your business | Where to start |
+| Restaurant, clinic, salon, or shop | Google Business Profile, reviews, and neighborhood searches |
+| Contractor or home service | Service pages, the boroughs you cover, and proof of completed work |
+| Law, finance, or consulting firm | Pages for each type of case or client, expert content, and trusted mentions |
+| Startup or software company | Comparison, use-case, and integration pages for buyers everywhere |
+| Online shop | Category pages, product content, and technical SEO |
+
+## Borough and neighborhood pages, done properly
+
+A page for Brooklyn makes sense if you have customers, jobs, staff, or a location there. Fifty copies of one page with the neighborhood changed don't help anyone, and Google treats that kind of page as spam. I'd rather build four strong area pages than forty thin ones.
+
+## Internet marketing consultant or SEO agency?
+
+| | Independent consultant | Large agency |
+| Who does the work | The person you spoke to | Often a team you haven't met |
+| Best for | Small and mid-sized businesses that want senior attention | Large companies that need many people at once |
+| Flexibility | Scope can change quickly | Usually fixed packages |
+| Limit | One person's capacity | Cost, and layers of communication |
+
+If you need ten people next month, hire an agency. If you want a clear plan and someone accountable for it, a consultant is often the better fit.
+
+## Related work
+
+Replacing your website? Protect your rankings first with [website migration SEO](/services/website-migration-seo-services). Want to know how AI tools describe you? See [GEO consulting](/services/geo-consulting). To understand the method before we talk, read the [SEO playbook](/blog/seo-playbook).`,
+    related: [
+      { label: 'Local SEO', href: '/services/local-seo-specialist' },
+      { label: 'SEO consulting', href: '/services/seo-consulting' },
+      { label: 'Website migration SEO', href: '/services/website-migration-seo-services' },
+      { label: 'SaaS SEO', href: '/services/saas-seo' },
+    ],
+    faqs: [
+      { q: 'Do you have an office in New York?', a: 'No. I work with New York businesses remotely, by video call, email, and shared reports. You deal directly with me, and we agree call times that suit your working day.' },
+      { q: 'How much do SEO services in New York cost?', a: 'It depends on your competition, the size of your site, and how much work you hand over. After a short call you get the scope and price in writing, either as a one-time project or a monthly fee.' },
+      { q: 'How long does SEO take in New York?', a: 'Improvements to existing pages and your Google Business Profile can show within a few months. Competitive citywide searches usually take six months or more, and some need much longer.' },
+      { q: 'What does an internet marketing and SEO consultant do?', a: 'A consultant finds out how your customers search, decides which work will bring enquiries, fixes or guides the website and content, and reports on results. You get senior advice without an agency team.' },
+      { q: 'Can a remote consultant do local SEO for NYC?', a: 'Yes. Local SEO relies on your location, service areas, reviews, and content, not the consultant’s address. Rankings can be checked from different parts of the city.' },
+      { q: 'Can you guarantee a first-page ranking in New York?', a: 'No, and nobody honestly can. I can give you a written plan, clear priorities, and monthly reporting so you can judge progress.' },
+    ],
+  },
+  {
     slug: 'seo-consultant-glasgow',
     name: 'SEO Consultant for Glasgow Businesses',
     title: 'SEO Consultant for Glasgow Businesses',

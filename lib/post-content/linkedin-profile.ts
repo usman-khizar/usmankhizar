@@ -81,4 +81,4 @@ Yes. Public LinkedIn profiles are indexed by Google, so a clear headline and Abo
 5. Reorder your skills so the most relevant come first.
 6. Customise your profile URL.
 
-Want a LinkedIn profile and content plan that brings in enquiries? [Get in touch](/contact). To publish beyond LinkedIn, see the [7 platforms](/blog/parasite-seo-7-platforms) worth using.`
+Want a LinkedIn profile and content plan that brings in enquiries? [Get in touch](/contact). Profile finished? Use these [12 LinkedIn hacks](/blog/linkedin-hacks) to turn it into conversations. To publish beyond LinkedIn, see the [7 platforms](/blog/parasite-seo-7-platforms) worth using.`

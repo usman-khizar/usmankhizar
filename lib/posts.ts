@@ -21,13 +21,21 @@ import { healthcareSeoServices } from './post-content/healthcare-seo-services'
 import { medicalSeoGuide } from './post-content/medical-seo-guide'
 import { healthcareSeoAgency } from './post-content/healthcare-seo-agency'
 import { automatedSeoSoftware } from './post-content/automated-seo-software'
+import { seoStrategyPosts } from './post-content/seo-strategy-posts'
+import { authorityPosts } from './post-content/authority-posts'
+import { socialPosts } from './post-content/social-posts'
 
 export interface FullPost extends Post {
   content: string
   author: string
+  /** FAQs kept beside the article. Older posts keep theirs in lib/faqs.ts. */
+  faqs?: { q: string; a: string }[]
 }
 
 export const allPosts: FullPost[] = [
+  ...seoStrategyPosts,
+  ...authorityPosts,
+  ...socialPosts,
   {
     slug: 'automated-seo-software',
     title: '10 Best Automated SEO Software Tools (and What Not to Automate)',
@@ -271,4 +279,19 @@ export const publishedPosts = allPosts.filter((p) => !unwritten.has(p.slug))
 
 export function isPublished(slug: string) {
   return !unwritten.has(slug)
+}
+
+/** Only what a card shows. Cards are client components, so passing a full post would send the whole article to the browser. */
+export function toCard({ slug, title, teaser, category, readTime, date }: FullPost): Post {
+  return { slug, title, teaser, category, readTime, date }
+}
+
+/** Posts in the same category first, then others. */
+export function relatedPosts(post: FullPost, count = 3): Post[] {
+  const i = publishedPosts.findIndex((p) => p.slug === post.slug)
+  // Start after the current post so articles in one category link on to each other, not all to the same three.
+  const others = [...publishedPosts.slice(i + 1), ...publishedPosts.slice(0, Math.max(i, 0))]
+  const same = others.filter((p) => p.category === post.category)
+  const rest = others.filter((p) => p.category !== post.category)
+  return [...same, ...rest].slice(0, count).map(toCard)
 }

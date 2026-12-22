@@ -66,7 +66,7 @@ export default function PostBody({ content }: { content: string }) {
 
     if (lines.every((l) => /^\d+\.\s/.test(l))) {
       return (
-        <ol key={key} style={{ ...P, listStyle: 'decimal', paddingLeft: '1.4rem', margin: '0 0 1.5rem', display: 'grid', gap: '0.5rem' }}>
+        <ol key={key} start={parseInt(lines[0], 10)} style={{ ...P, listStyle: 'decimal', paddingLeft: '1.4rem', margin: '0 0 1.5rem', display: 'grid', gap: '0.5rem' }}>
           {lines.map((l, j) => <li key={j}>{inline(l.replace(/^\d+\.\s/, ''), `${key}-${j}`)}</li>)}
         </ol>
       )

@@ -61,6 +61,8 @@ async function capture(cdp, url, { width, height, fullHeight = false, wait = 150
   await cdp.send('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: false })
   await cdp.send('Page.navigate', { url })
   await sleep(wait)
+  // Slow font downloads used to leave covers with no text, so wait for them (up to 20 seconds).
+  await cdp.send('Runtime.evaluate', { expression: 'Promise.race([document.fonts.ready, new Promise((r) => setTimeout(r, 20000))]).then(() => true)', awaitPromise: true })
   if (script) await cdp.send('Runtime.evaluate', { expression: script, awaitPromise: true })
   await sleep(300)
   let h = height

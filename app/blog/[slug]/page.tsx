@@ -13,7 +13,7 @@ import PostCard from '@/components/blog/PostCard'
 import PostBody from '@/components/blog/PostBody'
 import SubscribeForm from '@/components/forms/SubscribeForm'
 import { canCaptureLeads } from '@/lib/crm'
-import { allPosts, getPostBySlug, isPublished, publishedPosts } from '@/lib/posts'
+import { allPosts, getPostBySlug, isPublished, relatedPosts } from '@/lib/posts'
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -59,7 +59,7 @@ export default async function BlogPostPage({ params }: Props) {
   if (!post) notFound()
 
   const richContent = richPostsContent[slug]
-  const related = publishedPosts.filter((p) => p.slug !== slug).slice(0, 3)
+  const related = relatedPosts(post)
 
   const blogPostingSchema = {
     '@context': 'https://schema.org',
@@ -72,7 +72,7 @@ export default async function BlogPostPage({ params }: Props) {
     url: `https://usmankhizar.com/blog/${slug}`,
   }
 
-  const baseFaqs = richContent?.faqs ?? postFaqs[slug] ?? null
+  const baseFaqs = richContent?.faqs ?? postFaqs[slug] ?? post.faqs ?? null
   const faqs = baseFaqs ? [...baseFaqs, ...(postExtraFaqs[slug] ?? [])] : null
   const faqSchema = faqs
     ? {

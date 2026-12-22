@@ -12,7 +12,7 @@ import PageHeroSection from '@/components/sections/PageHeroSection'
 import PillTag from '@/components/ui/PillTag'
 import { BlogVisual } from '@/components/sections/HeroVisuals'
 import Link from 'next/link'
-import { publishedPosts } from '@/lib/posts'
+import { publishedPosts, toCard } from '@/lib/posts'
 
 export const metadata: Metadata = {
   title: 'Blog',
@@ -28,8 +28,7 @@ export const metadata: Metadata = {
 
 const categories = ['All', 'SEO/GEO/AEO', 'Parasite SEO', 'LinkedIn', 'Copywriting', 'Tools']
 
-const featured = publishedPosts[0]
-const rest = publishedPosts.slice(1)
+const [featured, ...rest] = publishedPosts.map(toCard)
 
 export default function BlogPage() {
   return (

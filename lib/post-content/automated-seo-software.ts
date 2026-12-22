@@ -103,7 +103,7 @@ Frase pulls the top search results for a query, summarises their headings and qu
 
 Google Search Console emails you when Google finds new indexing, security, or page experience issues, and shows the real searches people use to find you. Connect it to Looker Studio and you get a live dashboard that updates itself, which you can share with anyone.
 
-**What it automates well:** error alerts and reporting, using Google's own data.
+**What it automates well:** error alerts and reporting, using Google's own data. For a free sheet to log positions, use my [rank tracker template](/blog/rank-tracker-template).
 **Best for:** every website. Set this up before you pay for anything else.
 
 ## Build your own SEO automations
